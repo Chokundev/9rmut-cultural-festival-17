@@ -1,0 +1,6 @@
+config/config.php
+uploads/*
+!uploads/.htaccess
+.playwright-mcp/
+.DS_Store
+Thumbs.db

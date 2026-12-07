@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย ครั้งที่ ๑๗</title>
+<meta name="description" content="กิจกรรม ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย ครั้งที่ ๑๗ “ราชมงคลรวมใจภักดิ์ รักษ์สานศิลป์แผ่นดินสยาม” ๓๑ มีนาคม – ๕ เมษายน ๒๕๗๐ ณ มทร.พระนคร และลานคนเมือง ศาลาว่าการกรุงเทพมหานคร">
+<meta name="theme-color" content="#3a1f57">
+<link rel="icon" href="assets/img/temp/emblem.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ========== Design tokens ========== */
+:root{
+  --ivory:#FCF8F0;
+  --cream:#F5EDDC;
+  --sand:#EADCC0;
+  --gold:#B8862B;
+  --gold-light:#DDB75E;
+  --gold-pale:#F3E3B8;
+  --gold-deep:#8A6316;
+  --purple:#4E2C70;
+  --purple-deep:#2D1846;
+  --purple-ink:#3A1F57;
+  --purple-soft:#F1EAF6;
+  --brown:#5B3F25;
+  --ink:#2A2019;
+  --muted:#6D6152;
+  --line:#E4D6B8;
+  --white:#FFFFFF;
+
+  --font-head:"Noto Serif Thai", serif;
+  --font-body:"IBM Plex Sans Thai", system-ui, sans-serif;
+
+  --radius-sm:8px;
+  --radius:14px;
+  --radius-lg:22px;
+  --shadow-sm:0 1px 2px rgba(58,31,87,.06), 0 2px 8px rgba(58,31,87,.05);
+  --shadow:0 10px 30px -12px rgba(58,31,87,.22);
+  --container:1180px;
+  --gutter:clamp(16px, 4vw, 32px);
+
+  --grad-gold:linear-gradient(135deg,#8A6316 0%,#C99A3A 35%,#F0D58C 55%,#B8862B 80%,#8A6316 100%);
+  /* ลายประจำยาม */
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23B8862B' stroke-width='.9'%3E%3Cpath d='M28 16c3.6 5.4 3.6 8 0 12-3.6-4-3.6-6.6 0-12zM40 28c-5.4 3.6-8 3.6-12 0 4-3.6 6.6-3.6 12 0zM28 40c-3.6-5.4-3.6-8 0-12 3.6 4 3.6 6.6 0 12zM16 28c5.4-3.6 8-3.6 12 0-4 3.6-6.6 3.6-12 0z'/%3E%3Ccircle cx='28' cy='28' r='1.8'/%3E%3Cpath d='M0 0l10 10M56 0L46 10M0 56l10-10M56 56L46 46' stroke-opacity='.6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.75;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.35;margin:0;color:var(--purple-ink);font-weight:600}
+p{margin:0}
+.container{max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--purple);color:#fff;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px;border-radius:6px}
+
+/* ========== Buttons ========== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:48px;padding:.7em 1.4em;border-radius:999px;font:600 1rem/1.2 var(--font-body);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .2s ease, background .2s ease}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--purple);color:#fff;box-shadow:0 6px 18px -8px rgba(78,44,112,.7)}
+.btn-primary:hover{background:var(--purple-ink)}
+.btn-gold{background:var(--grad-gold);color:var(--purple-deep);box-shadow:0 6px 20px -8px rgba(138,99,22,.8)}
+.btn-ghost{background:transparent;color:var(--purple);border-color:var(--gold)}
+.btn-ghost:hover{background:var(--gold-pale)}
+.btn-sm{min-height:40px;padding:.5em 1.1em;font-size:.95rem}
+
+/* ========== Header ========== */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(252,248,240,.88);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.site-header.scrolled{border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:38px;height:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand-text strong{font-family:var(--font-head);color:var(--purple-ink);font-size:1rem;white-space:nowrap}
+.brand-text span{font-size:.78rem;color:var(--muted);white-space:nowrap}
+.menu{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.menu a{display:block;padding:.45em .8em;border-radius:999px;text-decoration:none;font-weight:500;color:var(--ink);font-size:.95rem}
+.menu a:hover{background:var(--cream)}
+.menu a[aria-current]{color:var(--purple);background:var(--purple-soft)}
+.nav-cta{display:flex;align-items:center;gap:8px}
+.menu-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--white);align-items:center;justify-content:center;cursor:pointer}
+.menu-toggle svg{width:22px;height:22px;color:var(--purple-ink)}
+
+/* ========== Ornaments ========== */
+.tag{display:inline-flex;align-items:center;gap:.5em;padding:.3em 1.4em;font:600 .9rem/1.4 var(--font-head);color:var(--gold-pale);background:var(--purple);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 .9rem/1.4 var(--font-body);color:var(--gold-deep);letter-spacing:.02em}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.eyebrow::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.flower{width:18px;height:18px;color:var(--gold);flex:none}
+.river{display:block;width:100%;height:36px}
+.section{padding-block:clamp(64px, 9vw, 112px);position:relative}
+.section-head{text-align:center;max-width:720px;margin:0 auto clamp(32px,5vw,52px)}
+.section-head h2{font-size:clamp(1.7rem, 3.4vw, 2.4rem);margin-top:10px;text-wrap:balance}
+.section-head.wide{max-width:900px}
+.section-head p{color:var(--muted);margin-top:12px}
+.section-head .underline{display:block;width:120px;height:14px;margin:14px auto 0}
+.more{text-align:center;margin-top:36px}
+
+/* ========== Hero ========== */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(60% 70% at 78% 38%, rgba(243,227,184,.95) 0%, rgba(243,227,184,0) 70%),
+  linear-gradient(180deg,var(--ivory) 0%,var(--cream) 100%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:var(--pattern);background-size:56px;opacity:.16;-webkit-mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.35) 55%,transparent 80%);mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.35) 55%,transparent 80%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(24px,4vw,56px);padding-block:clamp(40px,6vw,72px) clamp(120px,14vw,170px)}
+.hero-kicker{font-size:.95rem;color:var(--brown);line-height:1.7;max-width:34em}
+.hero-kicker b{color:var(--purple-ink);font-weight:600}
+.hero h1{font-size:clamp(2rem, 4.6vw, 3.35rem);line-height:1.3;margin-top:18px;letter-spacing:-.005em}
+.hero h1 .gold{background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .theme{margin-top:18px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;color:var(--ink)}
+.hero-meta div{display:flex;align-items:flex-start;gap:8px;font-size:.98rem;line-height:1.55}
+.hero-meta svg{width:20px;height:20px;color:var(--gold);flex:none;margin-top:2px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-art{position:relative;display:grid;place-items:center}
+.hero-art .halo{position:absolute;width:88%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,250,232,1) 0%,rgba(243,227,184,.75) 45%,rgba(243,227,184,0) 70%)}
+.hero-art .ring{position:absolute;width:82%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(184,134,43,.35)}
+.hero-art .ring.r2{width:96%;border-style:dashed;border-color:rgba(184,134,43,.22);animation:spin 120s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-art img{position:relative;width:min(100%,520px);filter:drop-shadow(0 18px 30px rgba(91,63,37,.25))}
+.skyline{position:absolute;left:0;right:0;bottom:0;height:clamp(90px,12vw,150px);color:var(--gold);opacity:.5;pointer-events:none}
+.skyline svg{width:100%;height:100%}
+
+/* countdown / now-next */
+.status-wrap{position:relative;margin-top:calc(-1 * clamp(70px,9vw,100px));z-index:2}
+.status{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:clamp(18px,3vw,28px) clamp(18px,3.5vw,36px);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(16px,3vw,40px)}
+.status-label{font-family:var(--font-head);color:var(--purple-ink);font-weight:600;font-size:1.1rem;line-height:1.4}
+.status-label small{display:block;font-family:var(--font-body);font-weight:400;color:var(--muted);font-size:.88rem;margin-top:2px}
+.countdown{display:flex;justify-content:center;gap:clamp(8px,1.6vw,18px)}
+.cd{min-width:clamp(62px,8vw,88px);text-align:center;padding:10px 6px;border-radius:var(--radius);background:linear-gradient(180deg,var(--purple-soft),#fff);border:1px solid #E5DAF0}
+.cd b{display:block;font:700 clamp(1.6rem,3.4vw,2.3rem)/1.1 var(--font-head);color:var(--purple);font-variant-numeric:tabular-nums}
+.cd span{font-size:.82rem;color:var(--muted)}
+.nownext{display:none;gap:14px;grid-template-columns:1fr 1fr}
+.nn{padding:12px 16px;border-radius:var(--radius);border:1px solid var(--line);background:var(--ivory)}
+.nn .k{font-size:.8rem;font-weight:600;color:var(--gold-deep);display:flex;align-items:center;gap:6px}
+.nn.live .k{color:#B3261E}
+.nn.live .k::before{content:"";width:8px;height:8px;border-radius:50%;background:#D93025;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.nn .t{font-weight:600;color:var(--purple-ink);line-height:1.45;margin-top:2px}
+.nn .p{font-size:.86rem;color:var(--muted)}
+.status.is-live .countdown{display:none}
+.status.is-live .nownext{display:grid}
+
+/* ========== Gallery band ========== */
+.gallery-band{position:relative;overflow:hidden;color:#F6EEDD;background:radial-gradient(70% 120% at 90% 10%,#5E3A85 0%,var(--purple-deep) 60%)}
+.gallery-band::before{content:"";position:absolute;inset:0;background-image:var(--pattern);background-size:56px;opacity:.12}
+.gallery-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,64px);align-items:center}
+.gallery-band h2{color:#fff;font-size:clamp(1.7rem,3.4vw,2.4rem);margin-top:14px}
+.gallery-band .lead{color:#E7DCF0;margin-top:12px;max-width:36em}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.steps li{padding:16px;border-radius:var(--radius);background:rgba(255,255,255,.06);border:1px solid rgba(221,183,94,.28)}
+.steps .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--grad-gold);color:var(--purple-deep);font:700 1rem var(--font-head)}
+.steps p{margin-top:8px;font-size:.95rem;line-height:1.55;color:#F3EADB}
+.gallery-band .btn{margin-top:28px}
+.qr-card{background:var(--ivory);color:var(--ink);border-radius:var(--radius-lg);padding:24px;text-align:center;box-shadow:0 20px 40px -18px rgba(0,0,0,.5);position:relative}
+.qr-card::before{content:"";position:absolute;inset:8px;border:1px solid var(--gold-light);border-radius:16px;pointer-events:none}
+.qr-box{width:180px;height:180px;margin:6px auto 0;padding:10px;background:#fff;border-radius:12px;display:grid;place-items:center}
+.qr-box img,.qr-box canvas{width:100%!important;height:auto!important}
+.qr-card h3{font-size:1.1rem}
+.qr-card p{font-size:.85rem;color:var(--muted);margin-top:8px}
+
+/* ========== Concept ========== */
+.concept{background:var(--ivory)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pillar{position:relative;padding:30px 26px 26px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm)}
+.pillar .num{position:absolute;top:-18px;left:26px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--purple);color:var(--gold-pale);font:700 1.1rem var(--font-head);box-shadow:0 0 0 4px var(--ivory)}
+.pillar h3{font-size:1.3rem;margin-top:6px}
+.pillar p{color:var(--muted);margin-top:10px;font-size:.97rem}
+.royal{margin-top:28px;display:flex;gap:18px;align-items:center;padding:22px 26px;border-radius:var(--radius-lg);background:linear-gradient(90deg,var(--gold-pale),#FBF3DD 60%,var(--ivory));border:1px solid #EAD3A0}
+.royal svg{width:42px;height:42px;color:var(--gold-deep);flex:none}
+.royal p{color:var(--brown);font-size:.98rem}
+.royal b{color:var(--purple-ink)}
+.symbols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.symbol{display:flex;gap:18px;align-items:center;padding:18px;border-radius:var(--radius);background:var(--cream);text-decoration:none;transition:background .2s}
+.symbol:hover{background:var(--sand)}
+.symbol .thumb{width:84px;height:84px;flex:none;display:grid;place-items:center;border-radius:14px;background:radial-gradient(circle,#FFF8E6,#F1E1B7)}
+.symbol .thumb img{max-width:72px;max-height:72px;object-fit:contain}
+.symbol h4{font-size:1.05rem}
+.symbol p{font-size:.88rem;color:var(--muted);line-height:1.55;margin-top:4px}
+
+/* ========== Live ========== */
+.live-card{display:grid;grid-template-columns:1.4fr 1fr;gap:0;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);background:var(--white);box-shadow:var(--shadow-sm)}
+.live-screen{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#2D1846,#4E2C70);display:grid;place-items:center;color:#E9DDF3;text-align:center;padding:24px}
+.live-screen::before{content:"";position:absolute;inset:0;background-image:var(--pattern);background-size:56px;opacity:.12}
+.live-screen .play{position:relative;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--gold-light);margin:0 auto 12px}
+.live-screen .play svg{width:28px;height:28px;color:var(--gold-light);margin-left:4px}
+.live-screen p{position:relative;font-size:.95rem}
+.live-info{padding:clamp(22px,3vw,34px)}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;padding:.25em .8em;border-radius:999px;background:var(--cream);color:var(--brown)}
+.badge.off::before{content:"";width:7px;height:7px;border-radius:50%;background:#A99C88}
+.live-info h3{font-size:1.4rem;margin-top:12px}
+.live-info ul{margin:14px 0 0;padding:0;list-style:none}
+.live-info li{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.live-info li:last-child{border:0}
+.live-info li b{color:var(--purple);min-width:88px;font-weight:600}
+
+/* ========== Schedule ========== */
+.schedule{background:linear-gradient(180deg,var(--cream),var(--ivory))}
+.days{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin;justify-content:center}
+.day{flex:none;min-width:96px;padding:10px 14px;border-radius:var(--radius);border:1px solid var(--line);background:var(--white);cursor:pointer;text-align:center;font-family:var(--font-body);color:var(--ink);transition:all .2s}
+.day .d{display:block;font:700 1.5rem/1.2 var(--font-head);color:var(--purple-ink)}
+.day .w{font-size:.82rem;color:var(--muted)}
+.day.hl{border-color:var(--gold-light)}
+.day::after{content:"ไฮไลต์";visibility:hidden;}
+.day.hl::after{visibility:visible;display:block;font-size:.7rem;font-weight:600;color:var(--gold-deep);margin-top:2px}
+.day[aria-selected="true"]{background:var(--purple);border-color:var(--purple);box-shadow:0 8px 18px -10px rgba(78,44,112,.8)}
+.day[aria-selected="true"] .d,.day[aria-selected="true"] .w,.day[aria-selected="true"]::after{color:#fff}
+.day[aria-selected="true"].hl::after{color:var(--gold-light)}
+.panel{max-width:880px;margin:22px auto 0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);overflow:hidden}
+.panel-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:18px 24px;background:linear-gradient(90deg,var(--purple-soft),#fff);border-bottom:1px solid var(--line)}
+.panel-head h3{font-size:1.15rem}
+.panel-head span{font-size:.88rem;color:var(--muted)}
+.tl{list-style:none;margin:0;padding:8px 24px 16px}
+.tl li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #F0E7D6;position:relative}
+.tl li:last-child{border-bottom:0}
+.tl time{font-weight:600;color:var(--purple);font-variant-numeric:tabular-nums;font-size:.95rem}
+.tl .what{font-weight:500;line-height:1.55}
+.tl .where{display:inline-flex;align-items:center;gap:5px;font-size:.84rem;color:var(--muted);margin-top:4px}
+.tl .where svg{width:14px;height:14px;color:var(--gold)}
+.tl li.key .what{color:var(--purple-ink);font-weight:600}
+.tl li.key .what::before{content:"★ ";color:var(--gold)}
+
+/* ========== Contest ========== */
+.contest-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contest{padding:28px;border-radius:var(--radius-lg);border:1px solid var(--line);background:var(--white);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.contest::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;background-image:var(--pattern);background-size:40px;opacity:.25;border-radius:50%}
+.contest .when{display:inline-flex;gap:8px;align-items:center;font-size:.9rem;color:var(--gold-deep);font-weight:600}
+.contest h3{font-size:1.4rem}
+.contest p{color:var(--muted);font-size:.96rem}
+.awards{margin-top:20px;padding:clamp(22px,3vw,34px);border-radius:var(--radius-lg);background:var(--purple-deep);color:#F1E7D3;position:relative;overflow:hidden}
+.awards::before{content:"";position:absolute;inset:0;background-image:var(--pattern);background-size:56px;opacity:.1}
+.awards-head{position:relative;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.awards-head h3{color:#fff;font-size:1.3rem}
+.awards-head p{font-size:.9rem;color:#D7C8E6;flex-basis:100%}
+.award-list{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.award{padding:18px;border-radius:var(--radius);background:rgba(255,255,255,.06);border:1px solid rgba(221,183,94,.3)}
+.award svg{width:30px;height:30px;color:var(--gold-light)}
+.award h4{color:var(--gold-pale);font-size:1.02rem;margin-top:8px}
+.award p{font-size:.86rem;color:#D7C8E6;margin-top:4px;line-height:1.55}
+
+/* ========== 9 RMUT ========== */
+.logos-strip{width:100%;max-width:820px;margin:0 auto 36px}
+.unis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.uni{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:var(--radius);background:var(--white);border:1px solid var(--line)}
+.uni .n{width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;font:600 .95rem var(--font-head);color:var(--gold-deep);border:1px solid var(--gold-light);background:var(--ivory)}
+.uni b{font-weight:600;line-height:1.4;display:block}
+.uni small{color:var(--muted);font-size:.82rem}
+.uni .pill{margin-left:auto;font-size:.72rem;font-weight:600;padding:.2em .7em;border-radius:999px;white-space:nowrap}
+.uni.host{border-color:var(--purple);background:var(--purple-soft)}
+.uni.host .pill{background:var(--purple);color:#fff}
+.uni.next .pill{background:var(--gold-pale);color:var(--gold-deep)}
+.handover{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-top:28px;padding:22px 26px;border-radius:var(--radius-lg);border:1px dashed var(--gold-light);background:var(--ivory)}
+.handover img{width:64px}
+.handover p{color:var(--brown)}
+.handover b{color:var(--purple-ink)}
+
+/* ========== Venue ========== */
+.venue{background:var(--cream)}
+.venues{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vcard{border-radius:var(--radius-lg);overflow:hidden;background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column}
+.map{aspect-ratio:16/10;background:var(--sand);position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(.15) saturate(.9)}
+.vbody{padding:22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vbody h3{font-size:1.2rem}
+.vbody p{color:var(--muted);font-size:.94rem}
+.vbody .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{font-size:.8rem;padding:.2em .75em;border-radius:999px;background:var(--purple-soft);color:var(--purple)}
+.vbody .btn{align-self:flex-start;margin-top:auto}
+
+/* ========== News & downloads ========== */
+.news-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:28px;align-items:start}
+.news-list{display:grid;gap:16px}
+.news{display:grid;grid-template-columns:180px 1fr;gap:18px;padding:14px;border-radius:var(--radius);background:var(--white);border:1px solid var(--line);text-decoration:none;transition:box-shadow .2s, transform .2s}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.news .img{aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--cream)}
+.news .img img{width:100%;height:100%;object-fit:cover}
+.news .img.ph{display:grid;place-items:center;background:linear-gradient(135deg,var(--purple-soft),var(--gold-pale))}
+.news .img.ph img{width:56px;height:auto;object-fit:contain;opacity:.85}
+.news time{font-size:.82rem;color:var(--gold-deep);font-weight:600}
+.news h3{font-size:1.08rem;margin-top:2px;line-height:1.45}
+.news p{font-size:.9rem;color:var(--muted);margin-top:6px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dl{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px}
+.dl h3{font-size:1.2rem;display:flex;align-items:center;gap:8px}
+.dl ul{list-style:none;padding:0;margin:12px 0 0}
+.dl a{display:flex;gap:12px;align-items:center;padding:12px 8px;border-radius:10px;text-decoration:none;border-bottom:1px solid #F0E7D6}
+.dl li:last-child a{border-bottom:0}
+.dl a:hover{background:var(--ivory)}
+.dl .ico{width:38px;height:44px;flex:none;border-radius:6px;background:var(--purple-soft);color:var(--purple);display:grid;place-items:center;font:700 .66rem var(--font-body)}
+.dl b{font-weight:500;line-height:1.4;display:block;font-size:.95rem}
+.dl small{color:var(--muted);font-size:.8rem}
+.sample{font-size:.72rem;font-weight:600;color:#9A5B00;background:#FFF1D6;padding:.1em .6em;border-radius:6px;margin-left:6px;vertical-align:middle}
+
+/* ========== Footer ========== */
+.site-footer{background:var(--purple-deep);color:#D9CCE6;position:relative;overflow:hidden}
+.site-footer::before{content:"";position:absolute;inset:0;background-image:var(--pattern);background-size:56px;opacity:.07}
+.foot{position:relative;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;padding-block:56px 36px}
+.foot .fbrand{display:flex;gap:14px;align-items:flex-start}
+.foot .fbrand img{width:56px}
+.foot h4{color:var(--gold-light);font-size:1rem;margin-bottom:12px}
+.foot strong{font-family:var(--font-head);color:#fff;font-size:1.05rem;display:block;line-height:1.5}
+.foot p,.foot li{font-size:.9rem;line-height:1.7}
+.foot ul{list-style:none;padding:0;margin:0}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--gold-light)}
+.copy{position:relative;border-top:1px solid rgba(221,183,94,.2);padding-block:18px;font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+/* mobile photo CTA */
+.mobile-cta{display:none}
+
+/* ========== Reveal ========== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.ring.r2{animation:none}html{scroll-behavior:auto}}
+
+/* ========== Responsive ========== */
+@media (max-width:1060px){
+  .menu{display:none}
+  .menu-toggle{display:inline-flex}
+  .menu.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;padding:12px var(--gutter) 20px;background:var(--ivory);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  .menu.open a{padding:.8em 1em;border-radius:12px}
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;text-align:center;padding-top:28px}
+  .hero-art{order:-1}
+  .hero-art img{width:min(78%,380px)}
+  .hero-kicker{margin-inline:auto}
+  .hero-meta,.hero-actions{justify-content:center}
+  .hero-meta{flex-direction:column;align-items:center}
+  .status{grid-template-columns:1fr;text-align:center}
+  .status .btn{justify-self:center}
+  .gallery-grid,.live-card,.news-grid{grid-template-columns:1fr}
+  .pillars,.symbols,.award-list,.unis{grid-template-columns:1fr 1fr}
+  .contest-grid,.venues{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot>div:first-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .brand-text span{display:none}
+  .nav-cta .btn{display:none}
+  .steps,.pillars,.symbols,.award-list,.unis{grid-template-columns:1fr}
+  .nownext{grid-template-columns:1fr}
+  .cd{min-width:0;flex:1}
+  .tl{padding-inline:16px}
+  .tl li{grid-template-columns:1fr;gap:2px}
+  .panel-head{padding:14px 16px}
+  .days{justify-content:flex-start}
+  .news{grid-template-columns:96px 1fr;gap:12px}
+  .handover{grid-template-columns:1fr;text-align:center}
+  .handover img{margin:0 auto}
+  .foot{grid-template-columns:1fr}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;transform:translateY(130%);transition:transform .3s ease}
+  .mobile-cta.show{transform:none}
+  .mobile-cta .btn{width:100%;min-height:52px;box-shadow:0 10px 30px -8px rgba(45,24,70,.6)}
+  .site-footer{padding-bottom:76px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปเนื้อหาหลัก</a>
+
+<!-- reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-flower" viewBox="0 0 24 24"><g fill="currentColor"><path d="M12 2c2.2 3.3 2.2 5.6 0 8.2-2.2-2.6-2.2-4.9 0-8.2zM22 12c-3.3 2.2-5.6 2.2-8.2 0 2.6-2.2 4.9-2.2 8.2 0zM12 22c-2.2-3.3-2.2-5.6 0-8.2 2.2 2.6 2.2 4.9 0 8.2zM2 12c3.3-2.2 5.6-2.2 8.2 0-2.6 2.2-4.9 2.2-8.2 0z"/><circle cx="12" cy="12" r="1.6"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 9"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M7 4h10v4a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8l-1-4H9l-1 4z"/></g></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></g></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8-8-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8V4z" fill="currentColor"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M24 4c2 3 2 5 0 7-2-2-2-4 0-7zM14 22l4-9 6 6 6-6 4 9M12 22h24l-2 6H14l-2-6zM15 28v10h18V28M11 38h26v4H11z"/><circle cx="24" cy="33" r="2"/></g></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></g></symbol>
+  <!-- golden river line -->
+  <symbol id="river" viewBox="0 0 1200 36" preserveAspectRatio="none">
+    <path d="M0 18 C150 2 300 34 450 18 S750 2 900 18 S1100 34 1200 18" fill="none" stroke="url(#riverGrad)" stroke-width="2"/>
+    <path d="M0 24 C150 8 300 40 450 24 S750 8 900 24 S1100 40 1200 24" fill="none" stroke="url(#riverGrad)" stroke-width=".8" opacity=".6"/>
+  </symbol>
+  <defs>
+    <linearGradient id="riverGrad" x1="0" x2="1"><stop offset="0" stop-color="#B8862B" stop-opacity="0"/><stop offset=".2" stop-color="#C99A3A"/><stop offset=".5" stop-color="#F0D58C"/><stop offset=".8" stop-color="#C99A3A"/><stop offset="1" stop-color="#B8862B" stop-opacity="0"/></linearGradient>
+  </defs>
+  <symbol id="underline" viewBox="0 0 120 14"><g fill="none" stroke="#B8862B" stroke-width="1.2"><path d="M0 7h46M74 7h46"/></g><g fill="#B8862B"><path d="M60 1c1.8 2.6 1.8 4.2 0 6-1.8-1.8-1.8-3.4 0-6zM60 13c-1.8-2.6-1.8-4.2 0-6 1.8 1.8 1.8 3.4 0 6zM53 7c2.6-1.8 4.2-1.8 6 0-1.8 1.8-3.4 1.8-6 0zM67 7c-2.6 1.8-4.2 1.8-6 0 1.8-1.8 3.4-1.8 6 0z"/><circle cx="46" cy="7" r="1.4"/><circle cx="74" cy="7" r="1.4"/></g></symbol>
+</svg>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="หน้าแรก">
+      <img src="assets/img/temp/emblem.webp" alt="" width="38" height="44">
+      <span class="brand-text"><strong>๙ ราชมงคลร่วมใจฯ ครั้งที่ ๑๗</strong><span>สืบสานวัฒนธรรมไทย · ๒๕๗๐</span></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#top" aria-current="page">หน้าแรก</a></li>
+      <li><a href="#about">เกี่ยวกับงาน</a></li>
+      <li><a href="#schedule">กำหนดการ</a></li>
+      <li><a href="#contest">การประกวด</a></li>
+      <li><a href="#rmut">๙ มทร.</a></li>
+      <li><a href="#news">ข่าวประกาศ</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm js-gallery" href="#" target="_blank" rel="noopener"><svg><use href="#i-photo"/></svg>รับรูปภาพ</a>
+      <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="เปิดเมนู"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="tag"><svg class="flower" style="color:var(--gold-light)"><use href="#i-flower"/></svg>เฉลิมพระเกียรติ ๗๒ พรรษา</span>
+      <h1>๙ ราชมงคลร่วมใจ<br><span class="gold">สืบสานวัฒนธรรมไทย</span><br>ครั้งที่ ๑๗</h1>
+      <p class="hero-kicker theme">“<b>ราชมงคลรวมใจภักดิ์ รักษ์สานศิลป์แผ่นดินสยาม</b>” ร่วมเฉลิมพระเกียรติ สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี ในโอกาสทรงเจริญพระชนมายุ ๖ รอบ</p>
+      <div class="hero-meta">
+        <div><svg><use href="#i-cal"/></svg><span>๓๑ มีนาคม – ๕ เมษายน ๒๕๗๐</span></div>
+        <div><svg><use href="#i-pin"/></svg><span>มทร.พระนคร และลานคนเมือง ศาลาว่าการกรุงเทพมหานคร</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary js-gallery" href="#" target="_blank" rel="noopener"><svg><use href="#i-photo"/></svg>รับรูปภาพกิจกรรม</a>
+        <a class="btn btn-ghost" href="#schedule">ดูกำหนดการ<svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="false">
+      <span class="halo"></span><span class="ring"></span><span class="ring r2"></span>
+      <img src="assets/img/temp/logo-event.webp" width="941" height="745" alt="โลโก้งาน ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย ครั้งที่ ๑๗ — เลข ๙ ไทย เสาชิงช้า และพระปรางค์วัดอรุณ">
+    </div>
+  </div>
+
+  <!-- skyline: พระปรางค์ · เสาชิงช้า · สายน้ำ -->
+  <div class="skyline" aria-hidden="true">
+    <svg viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.2">
+      <g transform="translate(140 22)">
+        <path d="M-34 110 C-30 70 -16 30 0 0 C16 30 30 70 34 110Z"/><path d="M0 0v-14M-4 -6h8"/>
+        <path d="M-27 80h54M-21 58h42M-14 36h28M-8 18h16"/>
+        <path d="M-60 110 C-57 92 -50 80 -44 74 C-38 80 -31 92 -28 110M28 110 C31 92 38 80 44 74 C50 80 57 92 60 110"/>
+      </g>
+      <g transform="translate(300 52)">
+        <path d="M-20 80 C-17 55 -9 25 0 6 C9 25 17 55 20 80Z"/><path d="M-15 56h30M-10 36h20"/>
+      </g>
+      <g transform="translate(1110 18)">
+        <path d="M-40 4 Q0 -8 40 4" stroke-width="2"/><path d="M-30 14h60" stroke-width="2"/>
+        <path d="M-24 2v112M24 2v112" stroke-width="2.4"/><path d="M-24 96h48M-34 114h68"/>
+      </g>
+      <g transform="translate(1270 40)">
+        <path d="M-26 92 C-22 60 -12 28 0 6 C12 28 22 60 26 92Z"/><path d="M0 6v-12"/><path d="M-20 66h40M-13 44h26M-7 24h14"/>
+      </g>
+      <path d="M0 132 H1440" stroke-opacity=".6"/>
+      <path d="M0 138 C240 130 480 146 720 138 S1200 130 1440 138" stroke-opacity=".5"/>
+      <path d="M0 145 C240 138 480 152 720 145 S1200 138 1440 145" stroke-opacity=".3"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Countdown / Now-Next -->
+<div class="container status-wrap reveal">
+  <div class="status" id="status">
+    <div class="status-label" id="statusLabel">นับถอยหลังสู่พิธีเปิด<small>ศุกร์ ๒ เมษายน ๒๕๗๐ · ๑๘.๓๐ น. · ลานคนเมือง</small></div>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="cd"><b id="cdD">–</b><span>วัน</span></div>
+      <div class="cd"><b id="cdH">–</b><span>ชั่วโมง</span></div>
+      <div class="cd"><b id="cdM">–</b><span>นาที</span></div>
+      <div class="cd"><b id="cdS">–</b><span>วินาที</span></div>
+    </div>
+    <div class="nownext" id="nownext">
+      <div class="nn live"><span class="k">กำลังดำเนินการ</span><div class="t" id="nowT">—</div><div class="p" id="nowP"></div></div>
+      <div class="nn"><span class="k">ถัดไป</span><div class="t" id="nextT">—</div><div class="p" id="nextP"></div></div>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="#live">ถ่ายทอดสด<svg><use href="#i-arrow"/></svg></a>
+  </div>
+</div>
+
+<!-- ===================== GALLERY CTA ===================== -->
+<section class="section gallery-band" id="gallery" style="margin-top:clamp(56px,7vw,88px)">
+  <div class="container gallery-grid">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--gold-light)">ภาพกิจกรรม</span>
+      <h2>รับรูปภาพของคุณจากงาน</h2>
+      <p class="lead">ภาพทุกกิจกรรมตลอด ๖ วัน ทั้งพิธีเปิด การแสดง ๙ ราชมงคล และการประกวดขับร้องเพลงลูกทุ่ง จะทยอยอัปโหลดขึ้นระบบแกลเลอรี</p>
+      <ol class="steps">
+        <li><span class="n">๑</span><p>กดปุ่มด้านล่าง หรือสแกน QR Code</p></li>
+        <li><span class="n">๒</span><p>เลือกกิจกรรม หรือค้นหาภาพของคุณ</p></li>
+        <li><span class="n">๓</span><p>ดาวน์โหลดภาพความละเอียดสูงได้ทันที</p></li>
+      </ol>
+      <a class="btn btn-gold js-gallery" href="#" target="_blank" rel="noopener"><svg><use href="#i-photo"/></svg>เข้าสู่แกลเลอรีรูปภาพ<svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="qr-card reveal">
+      <h3>สแกนเพื่อรับรูป</h3>
+      <div class="qr-box" id="qr" role="img" aria-label="QR Code ไปยังแกลเลอรีรูปภาพ"></div>
+      <p>ใช้กล้องมือถือสแกนได้เลย<br>ไม่ต้องติดตั้งแอป</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONCEPT ===================== -->
+<section class="section concept" id="about">
+  <div class="container">
+    <div class="section-head wide reveal">
+      <span class="eyebrow">แนวคิดการจัดงาน</span>
+      <h2>ราชมงคลรวมใจภักดิ์ รักษ์สานศิลป์แผ่นดินสยาม</h2>
+      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+      <p>มหาวิทยาลัยเทคโนโลยีราชมงคลทั้ง ๙ แห่ง ร่วมจัดกิจกรรมเฉลิมพระเกียรติด้านศิลปวัฒนธรรม และร่วมสืบสานความเป็นไทยให้เจริญรุ่งเรือง</p>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar reveal"><span class="num">๑</span><h3>ราชมงคลรวมใจภักดิ์</h3><p>การรวมใจเป็นหนึ่งเดียว เพื่อแสดงความจงรักภักดีต่อสถาบันพระมหากษัตริย์ และร่วมเฉลิมพระเกียรติในโอกาสทรงเจริญพระชนมายุ ๗๒ พรรษา</p></article>
+      <article class="pillar reveal"><span class="num">๒</span><h3>รักษ์สานศิลป์</h3><p>การอนุรักษ์ สืบสาน และต่อยอดงานศิลป วัฒนธรรม คีตศิลป์ และทัศนศิลป์ ไม่ให้สูญหายไปตามกาลเวลา</p></article>
+      <article class="pillar reveal"><span class="num">๓</span><h3>แผ่นดินสยาม</h3><p>ผืนแผ่นดินไทยที่มีประวัติศาสตร์ และรากเหง้าทางวัฒนธรรมอันยาวนาน</p></article>
+    </div>
+
+    <div class="royal reveal">
+      <svg aria-hidden="true"><use href="#i-crown"/></svg>
+      <p>เนื่องในวาระเฉลิมพระเกียรติ <b>สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี</b> ในโอกาสทรงเจริญพระชนมายุครบ ๗๒ พรรษา หรือครบ ๖ รอบ</p>
+    </div>
+
+    <div class="symbols">
+      <a class="symbol reveal" href="#about"><span class="thumb"><img src="assets/img/temp/logo-event.webp" alt=""></span><span><h4>โลโก้การจัดงาน</h4><p>เลข ๙ ไทย พระปรางค์วัดอรุณ เสาชิงช้า และสายน้ำเจ้าพระยาสีทอง</p></span></a>
+      <a class="symbol reveal" href="#about"><span class="thumb"><img src="assets/img/temp/emblem.webp" alt=""></span><span><h4>ตราสัญลักษณ์</h4><p>ต้นไม้หยั่งรากผสานเลข ๙ สื่อถึงวัฒนธรรมไทยที่งอกงามผ่านกาลเวลา</p></span></a>
+      <a class="symbol reveal" href="#rmut"><span class="thumb"><img src="assets/img/temp/scepter.webp" alt=""></span><span><h4>คฑาวัฒนธรรม</h4><p>สัญลักษณ์อันทรงเกียรติแห่งความร่วมมือของ ๙ มทร.</p></span></a>
+    </div>
+    <p class="more reveal"><a class="btn btn-ghost" href="#about">อ่านความหมายทั้งหมด<svg><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<svg class="river" aria-hidden="true"><use href="#river"/></svg>
+
+<!-- ===================== LIVE ===================== -->
+<section class="section" id="live" style="padding-top:clamp(40px,6vw,72px)">
+  <div class="container">
+    <div class="live-card reveal">
+      <div class="live-screen">
+        <div><span class="play"><svg><use href="#i-play"/></svg></span><p>ถ่ายทอดสดจะเริ่มในวันงาน<br>ผ่าน YouTube และ Facebook</p></div>
+      </div>
+      <div class="live-info">
+        <span class="badge off">ยังไม่เริ่มถ่ายทอดสด</span>
+        <h3>รับชมการถ่ายทอดสด</h3>
+        <ul>
+          <li><b>๒ เม.ย.</b><span>พิธีถวายพระพรชัยมงคล พิธีเปิด และการแสดง ๙ ราชมงคล</span></li>
+          <li><b>๓ เม.ย.</b><span>ประกวดขับร้องเพลงลูกทุ่ง ประเภทบุคคล</span></li>
+          <li><b>๔ เม.ย.</b><span>ประกวดขับร้องเพลงลูกทุ่ง ประเภททีม</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SCHEDULE ===================== -->
+<section class="section schedule" id="schedule">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">กำหนดการ</span>
+      <h2>๖ วันแห่งการสืบสานวัฒนธรรม</h2>
+      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    </div>
+    <div class="days reveal" role="tablist" aria-label="เลือกวัน" id="days"></div>
+    <div class="panel reveal" role="tabpanel" id="panel" aria-live="polite"></div>
+    <p class="more reveal"><a class="btn btn-ghost" href="#schedule">กำหนดการฉบับเต็ม<svg><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ===================== CONTEST ===================== -->
+<section class="section" id="contest">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">การประกวด</span>
+      <h2>ประกวดขับร้องเพลงลูกทุ่ง</h2>
+      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+      <p>ตัวแทนนักศึกษาจาก ๙ มหาวิทยาลัยเทคโนโลยีราชมงคล ชิงถ้วยพระราชทาน ณ เวทีกลาง ลานคนเมือง</p>
+    </div>
+    <div class="contest-grid">
+      <article class="contest reveal">
+        <span class="when"><svg width="18" height="18"><use href="#i-cal"/></svg>เสาร์ ๓ เม.ย. ๒๕๗๐ · ๑๘.๐๐ น.</span>
+        <h3>ประเภทบุคคล (ชาย – หญิง)</h3>
+        <p>ตัวแทนนักร้องเดี่ยวชายและหญิงจาก ๙ มทร. ประกาศผลภายในคืนเดียวกัน</p>
+      </article>
+      <article class="contest reveal">
+        <span class="when"><svg width="18" height="18"><use href="#i-cal"/></svg>อาทิตย์ ๔ เม.ย. ๒๕๗๐ · ๑๘.๐๐ น.</span>
+        <h3>ประเภททีม พร้อมหางเครื่อง</h3>
+        <p>การแสดงเต็มรูปแบบของนักร้องและแดนซ์เซอร์ ประกาศผลและมอบถ้วยพระราชทานในคืนเดียวกัน</p>
+      </article>
+    </div>
+    <div class="awards reveal">
+      <div class="awards-head">
+        <span class="tag" style="background:var(--grad-gold);color:var(--purple-deep)">ถ้วยพระราชทาน</span>
+        <h3>รางวัลการประกวดประเภททีม</h3>
+        <p>ถ้วยพระราชทาน สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี พร้อมถ้วยรางวัลรองชนะเลิศอันดับ ๑ และ ๒</p>
+      </div>
+      <div class="award-list">
+        <div class="award"><svg><use href="#i-trophy"/></svg><h4>ชนะเลิศการแข่งขัน</h4><p>ขับร้องเพลงลูกทุ่งพร้อมหางเครื่อง</p></div>
+        <div class="award"><svg><use href="#i-mic"/></svg><h4>นักร้องยอดเยี่ยม</h4><p>ชนะเลิศ รองชนะเลิศอันดับ ๑ และ ๒</p></div>
+        <div class="award"><svg><use href="#i-flower"/></svg><h4>ทีมแดนซ์เซอร์ยอดเยี่ยม</h4><p>ชนะเลิศ รองชนะเลิศอันดับ ๑ และ ๒</p></div>
+      </div>
+    </div>
+    <p class="more reveal"><a class="btn btn-ghost" href="#contest">เกณฑ์และผลการประกวด<svg><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ===================== 9 RMUT ===================== -->
+<section class="section" id="rmut" style="background:var(--ivory);padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">เครือข่าย ๙ มทร.</span>
+      <h2>มหาวิทยาลัยเทคโนโลยีราชมงคล ๙ แห่ง</h2>
+      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    </div>
+    <img class="logos-strip reveal" src="assets/img/temp/rmut-9-logos.webp" width="1292" height="193" alt="ตราของมหาวิทยาลัยเทคโนโลยีราชมงคลทั้ง ๙ แห่ง">
+    <div class="unis" id="unis"></div>
+    <div class="handover reveal">
+      <img src="assets/img/temp/scepter.webp" alt="คฑาวัฒนธรรม" width="64" height="80">
+      <p><b>พิธีส่งมอบคฑาวัฒนธรรม</b> — ในคืนพิธีเปิด ๒ เมษายน ๒๕๗๐ มทร.พระนคร ในฐานะเจ้าภาพครั้งที่ ๑๗ จะส่งมอบคฑาวัฒนธรรมให้ <b>มทร.ล้านนา</b> เจ้าภาพครั้งต่อไป</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VENUE ===================== -->
+<section class="section venue" id="venue">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">สถานที่จัดงาน</span>
+      <h2>การเดินทาง</h2>
+      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    </div>
+    <div class="venues">
+      <article class="vcard reveal">
+        <div class="map"><iframe loading="lazy" title="แผนที่ ลานคนเมือง ศาลาว่าการกรุงเทพมหานคร" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E0%B8%A5%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87&z=16&output=embed"></iframe></div>
+        <div class="vbody">
+          <h3>ลานคนเมือง ศาลาว่าการกรุงเทพมหานคร</h3>
+          <p>เวทีกลาง — พิธีเปิด การแสดงศิลปวัฒนธรรม และการประกวดขับร้องเพลงลูกทุ่ง (ใกล้เสาชิงช้า เขตพระนคร)</p>
+          <div class="chips"><span class="chip">๑–๔ เม.ย.</span><span class="chip">เขตพระนคร</span></div>
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E0%B8%A5%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>นำทาง</a>
+        </div>
+      </article>
+      <article class="vcard reveal">
+        <div class="map"><iframe loading="lazy" title="แผนที่ มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3&z=15&output=embed"></iframe></div>
+        <div class="vbody">
+          <h3>มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร</h3>
+          <p>ศูนย์เทเวศร์ และศูนย์โชติเวช — ลงทะเบียน สัมมนาเครือข่ายประกันคุณภาพฯ และฐานเรียนรู้ภูมิปัญญาไทย</p>
+          <div class="chips"><span class="chip">๓๑ มี.ค. – ๓ เม.ย.</span><span class="chip">เขตดุสิต</span></div>
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>นำทาง</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NEWS & DOWNLOADS ===================== -->
+<section class="section" id="news">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">ข่าวสาร</span>
+      <h2>ข่าวประกาศและเอกสาร</h2>
+      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    </div>
+    <div class="news-grid">
+      <div class="news-list">
+        <a class="news reveal" href="#news"><span class="img"><img src="assets/img/temp/photo-handover.jpg" alt="" loading="lazy"></span><span><time>๑๙ ต.ค. ๒๕๖๙</time><h3>ประชุมเตรียมความพร้อมการเป็นเจ้าภาพ ครั้งที่ ๑ <span class="sample">ตัวอย่าง</span></h3><p>สภานักศึกษาและองค์การนักศึกษา มทร.พระนคร ประชุมเตรียมความพร้อมการเป็นเจ้าภาพจัดกิจกรรม ณ อาคารกิจการนักศึกษา ศูนย์เทเวศร์</p></span></a>
+        <a class="news reveal" href="#news"><span class="img ph"><img src="assets/img/temp/emblem.webp" alt=""></span><span><time>— ๒๕๗๐</time><h3>ประกาศเกณฑ์การประกวดขับร้องเพลงลูกทุ่ง ประเภทบุคคลและประเภททีม <span class="sample">ตัวอย่าง</span></h3><p>รายละเอียดคุณสมบัติผู้เข้าประกวด เกณฑ์การให้คะแนน และกำหนดส่งใบสมัคร</p></span></a>
+        <a class="news reveal" href="#news"><span class="img ph"><img src="assets/img/temp/emblem.webp" alt=""></span><span><time>— ๒๕๗๐</time><h3>ลำดับการแสดงศิลปวัฒนธรรมไทย ๙ ราชมงคล คืนพิธีเปิด <span class="sample">ตัวอย่าง</span></h3><p>ลำดับการแสดงทั้ง ๙ ชุด ณ เวทีกลาง ลานคนเมือง วันที่ ๒ เมษายน ๒๕๗๐</p></span></a>
+      </div>
+      <aside class="dl reveal">
+        <h3><svg width="22" height="22" style="color:var(--gold)"><use href="#i-file"/></svg>เอกสารดาวน์โหลด</h3>
+        <ul>
+          <li><a href="#news"><span class="ico">PDF</span><span><b>กำหนดการฉบับเต็ม</b><small>อัปเดตล่าสุด —</small></span></a></li>
+          <li><a href="#news"><span class="ico">PDF</span><span><b>เกณฑ์การประกวดขับร้องเพลงลูกทุ่ง</b><small>ประเภทบุคคล / ประเภททีม</small></span></a></li>
+          <li><a href="#news"><span class="ico">DOC</span><span><b>แบบฟอร์มใบสมัคร</b><small>สำหรับผู้เข้าประกวด</small></span></a></li>
+          <li><a href="#news"><span class="ico">ZIP</span><span><b>ไฟล์โลโก้และตราสัญลักษณ์</b><small>สำหรับสื่อประชาสัมพันธ์</small></span></a></li>
+        </ul>
+      </aside>
+    </div>
+    <p class="more reveal"><a class="btn btn-ghost" href="#news">ข่าวทั้งหมด<svg><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <svg class="river" aria-hidden="true" style="position:relative;opacity:.8"><use href="#river"/></svg>
+  <div class="container foot">
+    <div>
+      <div class="fbrand">
+        <img src="assets/img/temp/emblem.webp" alt="" width="56" height="64">
+        <div><strong>๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย ครั้งที่ ๑๗</strong><p>และโครงการสัมมนาเชิงปฏิบัติการเพื่อการพัฒนาเครือข่ายประกันคุณภาพกิจกรรมนักศึกษา ๙ มทร.</p></div>
+      </div>
+    </div>
+    <div>
+      <h4>เจ้าภาพ</h4>
+      <p>สภานักศึกษาและองค์การนักศึกษา<br>กองพัฒนานักศึกษา<br>มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร</p>
+    </div>
+    <div>
+      <h4>ติดต่อ</h4>
+      <ul>
+        <li>โทร. — (ตั้งค่าในหลังบ้าน)</li>
+        <li>อีเมล —</li>
+        <li><a href="#">Facebook</a> · <a href="#">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copy"><span>© ๒๕๗๐ มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร</span><span>ตราสัญลักษณ์ออกแบบโดย ผศ.ยอดศักดิ์ ประชาราษฎร์ มทร.อีสาน</span></div>
+</footer>
+
+<div class="mobile-cta" id="mobileCta"><a class="btn btn-gold js-gallery" href="#" target="_blank" rel="noopener"><svg><use href="#i-photo"/></svg>รับรูปภาพกิจกรรม</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* ===== Site config (จะมาจากหลังบ้าน) ===== */
+const SITE = {
+  galleryUrl: "https://gallery.example.com/9rmut17",   // TODO: ใส่ URL ระบบแกลเลอรีจริง
+  ceremony: "2027-04-02T18:30:00+07:00"                // ๒ เม.ย. ๒๕๗๐ ๑๘.๓๐ น.
+};
+
+const TH = s => String(s).replace(/\d/g, d => "๐๑๒๓๔๕๖๗๘๙"[d]);
+
+/* gallery links + QR */
+document.querySelectorAll(".js-gallery").forEach(a => a.href = SITE.galleryUrl);
+if (window.QRCode) new QRCode(document.getElementById("qr"), {text: SITE.galleryUrl, width: 320, height: 320, colorDark: "#2D1846", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.M});
+
+/* ===== Schedule data (ร่าง จาก PDF) ===== */
+const LK = "ลานคนเมือง", TW = "มทร.พระนคร ศูนย์เทเวศร์", CW = "ศูนย์โชติเวช ชั้น ๔";
+const DAYS = [
+  {date:"2027-03-31", d:"๓๑", m:"มี.ค.", w:"พุธ", items:[
+    ["13:00","14:00","ลงทะเบียนผู้เข้าร่วมกิจกรรม (มทร.ละ ๑๐ คน)",TW],
+    ["14:00","16:30","ประชุมชี้แจงกำหนดการและเกณฑ์การประกวด · รับ AD Card และเสื้อโครงการ","ห้องกรมหลวง คณะครุศาสตร์อุตสาหกรรม"]]},
+  {date:"2027-04-01", d:"๑", m:"เม.ย.", w:"พฤหัสบดี", items:[
+    ["09:00","10:00","พิธีเปิดโครงการสัมมนาเชิงปฏิบัติการฯ ๙ มทร.",CW],
+    ["10:00","12:00","บรรยาย “บทบาทของการพัฒนานักศึกษาในยุคนวัตกรรมสร้างสรรค์”",CW],
+    ["11:00","16:00","ซ้อมเสมือนจริง การแสดงศิลปวัฒนธรรมไทย ๙ ราชมงคล",LK],
+    ["15:00","16:30","พิธีลงนามข้อตกลงความร่วมมือ (MOA) โดยนายกองค์การนักศึกษา ๙ มทร.",CW]]},
+  {date:"2027-04-02", d:"๒", m:"เม.ย.", w:"ศุกร์", hl:true, items:[
+    ["08:30","16:00","ศึกษาดูงาน นิทรรศน์รัตนโกสินทร์ และพิพิธภัณฑสถานแห่งชาติ พระนคร","เกาะรัตนโกสินทร์"],
+    ["18:00","18:30","พิธีถวายพระพรชัยมงคล สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ",LK,1],
+    ["18:30","19:00","พิธีเปิดกิจกรรม ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย ครั้งที่ ๑๗",LK,1],
+    ["19:00","19:15","พิธีส่งมอบคฑาวัฒนธรรมให้เจ้าภาพครั้งต่อไป มทร.ล้านนา",LK,1],
+    ["19:15","21:30","การแสดงศิลปวัฒนธรรมไทย ๙ ราชมงคล",LK,1]]},
+  {date:"2027-04-03", d:"๓", m:"เม.ย.", w:"เสาร์", hl:true, items:[
+    ["08:30","12:00","ฐานเรียนรู้นวัตกรรมและภูมิปัญญาไทย · Sleepy Spray · พิมพ์ลายผ้า · พัดบุหงารำไป · วุ้นดอกไม้",CW],
+    ["18:00","21:40","ประกวดขับร้องเพลงลูกทุ่ง ประเภทบุคคล (ชาย – หญิง) และประกาศผล",LK,1]]},
+  {date:"2027-04-04", d:"๔", m:"เม.ย.", w:"อาทิตย์", hl:true, items:[
+    ["18:00","21:30","ประกวดขับร้องเพลงลูกทุ่ง ประเภททีม พร้อมหางเครื่อง",LK,1],
+    ["21:30","22:00","ประกาศผลและมอบถ้วยพระราชทาน",LK,1]]},
+  {date:"2027-04-05", d:"๕", m:"เม.ย.", w:"จันทร์", items:[
+    ["08:30","12:00","เดินทางกลับโดยสวัสดิภาพ","—"]]}
+];
+const pinSvg = '<svg><use href="#i-pin"/></svg>';
+const daysEl = document.getElementById("days"), panel = document.getElementById("panel");
+function renderDay(i){
+  const day = DAYS[i];
+  [...daysEl.children].forEach((b,k)=>{b.setAttribute("aria-selected", k===i); b.tabIndex = k===i?0:-1;});
+  panel.innerHTML = `<div class="panel-head"><h3>วัน${day.w}ที่ ${day.d} ${day.m} ๒๕๗๐</h3><span>${day.hl?"ไฮไลต์ประจำวัน":"กิจกรรมผู้เข้าร่วม"}</span></div>
+  <ol class="tl">${day.items.map(([s,e,t,p,k])=>`<li class="${k?"key":""}"><time>${TH(s.replace(":","."))} – ${TH(e.replace(":","."))} น.</time><div><div class="what">${t}</div><span class="where">${pinSvg}${p}</span></div></li>`).join("")}</ol>`;
+}
+DAYS.forEach((d,i)=>{
+  const b = document.createElement("button");
+  b.className = "day" + (d.hl?" hl":""); b.setAttribute("role","tab"); b.setAttribute("aria-controls","panel");
+  b.innerHTML = `<span class="d">${d.d}</span><span class="w">${d.m} · ${d.w}</span>`;
+  b.onclick = () => renderDay(i);
+  b.onkeydown = e => { if(e.key==="ArrowRight"||e.key==="ArrowLeft"){ const n=(i+(e.key==="ArrowRight"?1:-1)+DAYS.length)%DAYS.length; renderDay(n); daysEl.children[n].focus(); } };
+  daysEl.appendChild(b);
+});
+const todayIdx = DAYS.findIndex(d => d.date === new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Bangkok"}));
+renderDay(todayIdx >= 0 ? todayIdx : 2);
+
+/* ===== 9 RMUT ===== */
+const UNIS = [
+  ["พระนคร","กรุงเทพมหานคร","host"],["กรุงเทพ","กรุงเทพมหานคร"],["ตะวันออก","ชลบุรี"],
+  ["ธัญบุรี","ปทุมธานี"],["รัตนโกสินทร์","นครปฐม"],["สุวรรณภูมิ","พระนครศรีอยุธยา"],
+  ["ล้านนา","เชียงใหม่","next"],["อีสาน","นครราชสีมา"],["ศรีวิชัย","สงขลา"]];
+document.getElementById("unis").innerHTML = UNIS.map(([n,p,f],i)=>`<div class="uni reveal ${f||""}"><span class="n">${TH(i+1)}</span><span><b>มทร.${n}</b><small>${p}</small></span>${f==="host"?'<span class="pill">เจ้าภาพ</span>':f==="next"?'<span class="pill">เจ้าภาพครั้งถัดไป</span>':""}</div>`).join("");
+
+/* ===== Countdown / Now-Next ===== */
+const EVENTS = DAYS.flatMap(d => d.items.map(([s,e,t,p]) => ({s:new Date(`${d.date}T${s}:00+07:00`), e:new Date(`${d.date}T${e}:00+07:00`), t, p})));
+const start = new Date("2027-03-31T00:00:00+07:00"), end = new Date("2027-04-05T23:59:59+07:00");
+const statusEl = document.getElementById("status"), target = new Date(SITE.ceremony);
+const pad = n => TH(String(n).padStart(2,"0"));
+function tick(){
+  const now = new Date();
+  if (now >= start && now <= end){
+    statusEl.classList.add("is-live");
+    document.getElementById("statusLabel").innerHTML = "ขณะนี้ในงาน<small>อัปเดตตามกำหนดการ</small>";
+    const cur = EVENTS.find(x => now >= x.s && now < x.e), nxt = EVENTS.find(x => x.s > now);
+    document.getElementById("nowT").textContent = cur ? cur.t : "ช่วงพัก";
+    document.getElementById("nowP").textContent = cur ? cur.p : "";
+    document.getElementById("nextT").textContent = nxt ? nxt.t : "จบกิจกรรมแล้ว ขอบคุณที่ร่วมงาน";
+    document.getElementById("nextP").textContent = nxt ? `${TH(nxt.s.toLocaleTimeString("th-TH",{hour:"2-digit",minute:"2-digit",timeZone:"Asia/Bangkok"}))} น. · ${nxt.p}` : "";
+    return;
+  }
+  let diff = Math.max(0, target - now) / 1000;
+  const d = Math.floor(diff/86400); diff -= d*86400;
+  const h = Math.floor(diff/3600); diff -= h*3600;
+  const m = Math.floor(diff/60), s = Math.floor(diff - m*60);
+  const $=id=>document.getElementById(id); $("cdD").textContent = TH(d); $("cdH").textContent = pad(h); $("cdM").textContent = pad(m); $("cdS").textContent = pad(s);
+}
+tick(); setInterval(tick, 1000);
+
+/* ===== UI ===== */
+const header = document.querySelector(".site-header"), mCta = document.getElementById("mobileCta");
+addEventListener("scroll", () => {
+  header.classList.toggle("scrolled", scrollY > 8);
+  mCta.classList.toggle("show", scrollY > 600);
+}, {passive:true});
+const toggle = document.querySelector(".menu-toggle"), menu = document.getElementById("menu");
+toggle.onclick = () => { const o = menu.classList.toggle("open"); toggle.setAttribute("aria-expanded", o); };
+menu.addEventListener("click", e => { if (e.target.tagName === "A") { menu.classList.remove("open"); toggle.setAttribute("aria-expanded", false); } });
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }), {rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
