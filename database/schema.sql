@@ -4,9 +4,8 @@
 -- รองรับ MySQL 5.7+ / MariaDB 10.2+ (utf8mb4_unicode_ci)
 -- =========================================================
 
-CREATE DATABASE IF NOT EXISTS `rmut17_cultural_festival`
-  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE `rmut17_cultural_festival`;
+-- หมายเหตุ: เลือกฐานข้อมูลเป้าหมายใน phpMyAdmin (เช่น offpre_std_sc_so) ก่อนกด Import
+-- (สำหรับ localhost หากยังไม่มีฐานข้อมูล ให้สร้างชื่อ rmut17_cultural_festival แล้วเลือกก่อน Import)
 
 SET NAMES utf8mb4;
 
