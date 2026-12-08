@@ -10,7 +10,7 @@ function e(?string $str): string
     return htmlspecialchars((string)$str, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-function th_digits(string|int|float $val): string
+function th_digits($val): string
 {
     return strtr((string)$val, [
         '0' => '๐', '1' => '๑', '2' => '๒', '3' => '๓', '4' => '๔',
@@ -89,7 +89,7 @@ function live_embed_url(string $url): ?string
         return 'https://www.youtube-nocookie.com/embed/' . $m[1] . '?rel=0';
     }
     // Facebook Video/Live
-    if (str_contains($url, 'facebook.com')) {
+    if (strpos($url, 'facebook.com') !== false) {
         return 'https://www.facebook.com/plugins/video.php?href=' . rawurlencode($url) . '&show_text=false';
     }
     return null;
