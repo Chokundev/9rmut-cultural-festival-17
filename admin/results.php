@@ -34,41 +34,83 @@ $awards = $pdo->query(
      ORDER BY c.sort_order ASC, a.award_group ASC, a.rank_order ASC'
 )->fetchAll();
 
-render_admin_header('จัดการผลการประกวด', 'results', $admin);
-if ($ok) echo '<div class="alert alert-ok">' . e($ok) . '</div>';
-if ($err) echo '<div class="alert alert-err">' . e($err) . '</div>';
+$subtabs = [
+    ['label' => 'กำหนดการ',   'href' => base_url('admin/schedule.php'), 'active' => false],
+    ['label' => 'ผลการประกวด', 'href' => base_url('admin/results.php'),  'active' => true],
+];
+$toast = ($ok || $err) ? ['msg' => $ok ?: $err, 'type' => $ok ? 'ok' : 'err'] : null;
+
+render_admin_header('จัดการผลการประกวด', 'events', $admin, [
+    'subtitle' => 'บันทึกและเผยแพร่ผลการประกวดแยกตามประเภทรางวัลและสถาบัน มทร.',
+    'subtabs'  => $subtabs,
+    'toast'    => $toast,
+]);
 ?>
 
-<section class="panel">
-  <h2>บันทึกผลการประกวดตามประเภทรางวัล</h2>
-  <table>
-    <thead><tr><th>รางวัล</th><th>มทร. ที่ได้รับรางวัล</th><th>ชื่อผู้เข้าประกวด / หมายเหตุ</th><th>เผยแพร่</th><th>บันทึก</th></tr></thead>
-    <tbody>
-      <?php foreach ($awards as $aw): ?>
-      <tr>
-        <td>
-          <b><?= e($aw['award_group']) ?></b><br>
-          <small><?= e($aw['rank_label']) ?> · <?= e($aw['trophy_note']) ?></small>
-        </td>
-        <td colspan="4">
-          <form method="post" style="display:grid;grid-template-columns:1fr 1fr auto auto;gap:10px;align-items:center">
-            <?= csrf_field() ?>
-            <input type="hidden" name="award_id" value="<?= (int)$aw['id'] ?>">
-            <select name="university_id">
-              <option value="">— ยังไม่ระบุ —</option>
-              <?php foreach ($unis as $u): ?>
-                <option value="<?= (int)$u['id'] ?>" <?= ((int)($aw['university_id'] ?? 0) === (int)$u['id']) ? 'selected' : '' ?>><?= e($u['short_name']) ?></option>
-              <?php endforeach; ?>
-            </select>
-            <input type="text" name="performer_name" placeholder="ชื่อนักร้อง / ทีม" value="<?= e($aw['performer_name'] ?? '') ?>">
-            <label style="white-space:nowrap"><input type="checkbox" name="is_published" <?= !empty($aw['is_published']) ? 'checked' : '' ?>> เผยแพร่</label>
-            <button type="submit" class="btn btn-primary btn-sm">บันทึก</button>
-          </form>
-        </td>
-      </tr>
-      <?php endforeach; ?>
-    </tbody>
-  </table>
+<section class="g-card">
+  <div class="g-card__head">
+    <div>
+      <h2 class="g-card__title">บันทึกผลการประกวดตามประเภทรางวัล</h2>
+      <p class="g-card__sub">จำนวนทั้งหมด <span style="font-variant-numeric:tabular-nums"><?= count($awards) ?></span> รางวัล — กดบันทึกทีละรายการ</p>
+    </div>
+    <div class="g-card__tools">
+      <div class="adm-searchbox">
+        <input type="search" data-filter-table="#resultsTable" placeholder="ค้นหารางวัล ประเภท หรือชื่อผู้เข้าประกวด...">
+      </div>
+    </div>
+  </div>
+  <div class="table-scroll">
+    <table class="cm-table" id="resultsTable">
+      <thead>
+        <tr>
+          <th>รางวัล</th>
+          <th>มทร. ที่ได้รับรางวัล</th>
+          <th>ชื่อผู้เข้าประกวด / หมายเหตุ</th>
+          <th>เผยแพร่</th>
+          <th style="text-align:right">บันทึก</th>
+        </tr>
+      </thead>
+      <tbody>
+        <?php foreach ($awards as $aw): ?>
+        <tr>
+          <td>
+            <strong><?= e($aw['award_group']) ?></strong>
+            <?php if (!empty($aw['is_published'])): ?>
+              <span class="badge badge--ok" style="margin-left:6px">เผยแพร่แล้ว</span>
+            <?php else: ?>
+              <span class="badge" style="margin-left:6px">ฉบับร่าง</span>
+            <?php endif; ?>
+            <br>
+            <small style="opacity:.75"><?= e($aw['rank_label']) ?> · <?= e($aw['trophy_note']) ?></small>
+          </td>
+          <td colspan="4">
+            <form method="post" style="display:grid;grid-template-columns:minmax(150px,1fr) minmax(160px,1fr) auto auto;gap:10px;align-items:center">
+              <?= csrf_field() ?>
+              <input type="hidden" name="award_id" value="<?= (int)$aw['id'] ?>">
+              <select class="field__input" name="university_id" aria-label="มทร. ที่ได้รับรางวัล">
+                <option value="">— ยังไม่ระบุ —</option>
+                <?php foreach ($unis as $u): ?>
+                  <option value="<?= (int)$u['id'] ?>" <?= ((int)($aw['university_id'] ?? 0) === (int)$u['id']) ? 'selected' : '' ?>><?= e($u['short_name']) ?></option>
+                <?php endforeach; ?>
+              </select>
+              <input class="field__input" type="text" name="performer_name" placeholder="ชื่อนักร้อง / ทีม" value="<?= e($aw['performer_name'] ?? '') ?>">
+              <label style="white-space:nowrap;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:.88rem">
+                <input type="checkbox" name="is_published" <?= !empty($aw['is_published']) ? 'checked' : '' ?>>
+                <span>เผยแพร่</span>
+              </label>
+              <button type="submit" class="btn btn--primary btn--sm">บันทึก</button>
+            </form>
+          </td>
+        </tr>
+        <?php endforeach; ?>
+        <?php if (!$awards): ?>
+        <tr>
+          <td colspan="5" style="text-align:center;opacity:.65;padding:24px">ไม่พบข้อมูลรายการรางวัล</td>
+        </tr>
+        <?php endif; ?>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <?php render_admin_footer(); ?>

@@ -1,0 +1,132 @@
+/* ==========================================================================
+   RMUT17 Admin Design System — Tokens
+   Quiet Monochrome + Violet Accent + Glass Chrome Only
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --font: 'IBM Plex Sans Thai', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Violet Accent (RGB triplets for flexible alpha composition) */
+  --accent-50:  245 243 255;
+  --accent-100: 237 233 254;
+  --accent-200: 221 214 254;
+  --accent-300: 196 181 253;
+  --accent-400: 167 139 250;
+  --accent-500: 139 92 246;
+  --accent-600: 124 58 237;
+  --accent-700: 109 40 217;
+  --accent-800: 91 33 182;
+  --accent-900: 76 29 149;
+  --accent-950: 46 16 101;
+
+  --accent:       rgb(var(--accent-600));
+  --accent-hover: rgb(var(--accent-700));
+  --accent-soft:  rgb(var(--accent-600) / 0.10);
+  --accent-ring:  rgb(var(--accent-600) / 0.24);
+  --accent-ink:   rgb(var(--accent-700));
+  --accent-on:    #ffffff;
+
+  /* Neutrals — Zinc Scale */
+  --zinc-50:  #fafafa;
+  --zinc-100: #f4f4f5;
+  --zinc-200: #e4e4e7;
+  --zinc-300: #d4d4d8;
+  --zinc-400: #a1a1aa;
+  --zinc-500: #71717a;
+  --zinc-600: #52525b;
+  --zinc-700: #3f3f46;
+  --zinc-800: #27272a;
+  --zinc-900: #18181b;
+  --zinc-950: #09090b;
+
+  /* Surfaces & Text */
+  --page:           #f6f6f8;
+  --surface-card:   #ffffff;
+  --surface-sunken: #f0f0f3;
+  --surface-hover:  #f4f4f6;
+  --surface-chrome: rgba(255, 255, 255, 0.74);
+  --surface-scrim:  rgba(24, 24, 27, 0.36);
+
+  --ink:            #111114;
+  --ink-2:          #3f3f46;
+  --muted:          #71717a;
+  --line:           rgba(24, 24, 27, 0.08);
+  --line-strong:    rgba(24, 24, 27, 0.14);
+
+  /* Semantic Status */
+  --ok:          #15803d;
+  --ok-soft:     rgba(22, 163, 74, 0.11);
+  --warn:        #b45309;
+  --warn-soft:   rgba(217, 119, 6, 0.12);
+  --danger:      #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.10);
+  --info:        #2563eb;
+  --info-soft:   rgba(37, 99, 235, 0.10);
+
+  /* Radii */
+  --r-card:  22px;
+  --r-modal: 28px;
+  --r-input: 14px;
+  --r-sm:    10px;
+  --r-pill:  999px;
+
+  /* Motion */
+  --ease:        cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.45, 0.64, 1);
+  --dur-fast:    150ms;
+  --dur:         240ms;
+
+  /* Layout */
+  --container: 1360px;
+  --dock-w:    60px;
+  --topbar-h:  68px;
+
+  /* Elevation */
+  --shadow-xs:     0 1px 2px rgba(9, 9, 11, 0.04);
+  --shadow-card:   0 1px 2px rgba(9, 9, 11, 0.04), 0 8px 24px -12px rgba(9, 9, 11, 0.08);
+  --shadow-chrome: 0 4px 20px -4px rgba(9, 9, 11, 0.10), 0 1px 2px rgba(9, 9, 11, 0.05);
+  --shadow-modal:  0 24px 64px -16px rgba(9, 9, 11, 0.24), 0 4px 16px -4px rgba(9, 9, 11, 0.08);
+}
+
+html.dark {
+  color-scheme: dark;
+
+  --accent:       rgb(var(--accent-400));
+  --accent-hover: rgb(var(--accent-300));
+  --accent-soft:  rgb(var(--accent-400) / 0.14);
+  --accent-ring:  rgb(var(--accent-400) / 0.30);
+  --accent-ink:   rgb(var(--accent-300));
+  --accent-on:    #120b24;
+
+  --page:           #09090b;
+  --surface-card:   #121216;
+  --surface-sunken: #18181e;
+  --surface-hover:  #1e1e26;
+  --surface-chrome: rgba(22, 22, 27, 0.76);
+  --surface-scrim:  rgba(0, 0, 0, 0.62);
+
+  --ink:            #f4f4f5;
+  --ink-2:          #d4d4d8;
+  --muted:          #a1a1aa;
+  --line:           rgba(255, 255, 255, 0.08);
+  --line-strong:    rgba(255, 255, 255, 0.15);
+
+  --ok:          #4ade80;
+  --ok-soft:     rgba(74, 222, 128, 0.14);
+  --warn:        #fbbf24;
+  --warn-soft:   rgba(251, 191, 36, 0.14);
+  --danger:      #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --info:        #60a5fa;
+  --info-soft:   rgba(96, 165, 250, 0.14);
+
+  --shadow-xs:     0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-card:   0 1px 2px rgba(0, 0, 0, 0.32), 0 12px 28px -14px rgba(0, 0, 0, 0.50);
+  --shadow-chrome: 0 8px 28px -6px rgba(0, 0, 0, 0.55), 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-modal:  0 28px 72px -12px rgba(0, 0, 0, 0.72), 0 4px 16px -4px rgba(0, 0, 0, 0.40);
+}
