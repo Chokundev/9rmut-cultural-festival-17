@@ -10,6 +10,7 @@ return [
         'base_url' => '',
         'timezone' => 'Asia/Bangkok',
         'debug'    => false,
+        'qr_pretty_url' => true,
     ],
 
     'db' => [

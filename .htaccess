@@ -1,0 +1,27 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # ป้องกันการเข้าถึงไฟล์ระบบโดยตรงผ่านเว็บ
+    RewriteRule ^(config|database|includes)(/|$) - [F,L]
+
+    # เส้นทาง Smart Pass & Festival Web App
+    RewriteRule ^c/([A-Za-z0-9_-]{4,16})/?$ card.php?t=$1 [L,QSA]
+    RewriteRule ^pass/?$ pass.php [L,QSA]
+    RewriteRule ^stamps/?$ stamps.php [L,QSA]
+    RewriteRule ^photobooth/?$ photobooth.php [L,QSA]
+    RewriteRule ^guide/?$ guide.php [L,QSA]
+    RewriteRule ^boards/?$ boards.php [L,QSA]
+    RewriteRule ^scan/?$ scan.php [L,QSA]
+</IfModule>
+
+<FilesMatch "\.(sql|bak|log|ini)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

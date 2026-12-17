@@ -45,6 +45,7 @@ $navItems = [
   <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
   <symbol id="i-photo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 9"/></g></symbol>
+  <symbol id="i-pass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.5c.8-1.8 2-2.5 3.2-2.5s2.4.7 3.2 2.5"/><path d="M14.5 9.5h3.8M14.5 13h3.8"/></g></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-trophy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M7 4h10v4a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8l-1-4H9l-1 4z"/></g></symbol>
   <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></g></symbol>
@@ -78,6 +79,7 @@ $navItems = [
       <?php endforeach; ?>
     </ul>
     <div class="nav-cta">
+      <a class="btn btn-tonal btn-sm btn-mypass" href="<?= e(base_url('pass.php')) ?>"><svg><use href="#i-pass"/></svg>My Pass</a>
       <a class="btn btn-primary btn-sm js-gallery" href="<?= e($galleryUrl) ?>" target="_blank" rel="noopener"><svg><use href="#i-photo"/></svg>รับรูปภาพ</a>
       <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="เปิดเมนู"><svg viewBox="0 0 24 24" aria-hidden="true"><line class="bar b1" x1="4" y1="7" x2="20" y2="7"/><line class="bar b2" x1="4" y1="12" x2="20" y2="12"/><line class="bar b3" x1="4" y1="17" x2="20" y2="17"/></svg></button>
     </div>

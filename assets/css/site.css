@@ -1296,3 +1296,25 @@ dialog.blessing-dialog.is-closing::backdrop {
   .awards-band { clip-path: polygon(0 16px, 100% 0, 100% 100%, 0 100%); margin-top: -16px; }
   .slide-card { width: 270px; }
 }
+
+/* ========== Companion App Entry (My Pass) ========== */
+.btn-mypass {
+  background: var(--cream);
+  color: var(--purple-ink);
+  border: 1px solid var(--hairline);
+}
+.btn-mypass:hover { background: var(--cream-deep); }
+@media (max-width: 640px) {
+  .mobile-cta { gap: 8px; }
+  .mobile-cta .js-gallery { flex: 1; }
+  .mobile-cta .btn-mypass-mobile {
+    flex: 0 0 auto;
+    width: auto;
+    padding-inline: 14px;
+    background: var(--ivory);
+    color: var(--purple-ink);
+    border: 1px solid var(--hairline);
+    box-shadow: 0 12px 30px -8px rgba(45, 24, 70, .45);
+    white-space: nowrap;
+  }
+}

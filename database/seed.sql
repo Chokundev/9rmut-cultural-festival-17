@@ -108,3 +108,74 @@ INSERT IGNORE INTO `rmut17_gallery_slides` (`id`, `title`, `caption`, `image_pat
 (4, 'เกาะรัตนโกสินทร์', 'ทัศนศึกษาแหล่งเรียนรู้ทางประวัติศาสตร์และศิลปวัฒนธรรม', 'assets/img/gallery/slide-04-rattanakosin.jpg', 4, 1),
 (5, 'อัตลักษณ์และเสื้อโครงการ ครั้งที่ ๑๗', 'ลวดลายพระปรางค์วัดอรุณฯ เสาชิงช้า และสายน้ำเจ้าพระยา', 'assets/img/gallery/slide-05-shirt.jpg', 5, 1),
 (6, 'ถ้วยรางวัลพระราชทาน', 'ถ้วยพระราชทาน สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ', 'assets/img/gallery/slide-06-trophy.jpg', 6, 1);
+
+-- อัปเดต 9 มทร. (code, color_hex, stamp_icon_path, host_contact_json)
+UPDATE `rmut17_universities` SET `code` = 'RMUTP', `color_hex` = '#7C3AED', `stamp_icon_path` = 'assets/img/stamps/rmutp.svg', `host_contact_json` = '{"coordinator":"พี่ต้น กองพัฒน์ มทร.พระนคร","phone":"081-901-1701","line":"@rmutp_host17","van_driver":"พี่สมชาย (รถตู้เจ้าภาพ 1)","van_phone":"089-111-1701","hotel":"โรงแรมรอยัล รัตนโกสินทร์"}' WHERE `id` = 1;
+UPDATE `rmut17_universities` SET `code` = 'RMUTK', `color_hex` = '#16A34A', `stamp_icon_path` = 'assets/img/stamps/rmutk.svg', `host_contact_json` = '{"coordinator":"พี่บอส องค์การนักศึกษา มทร.กรุงเทพ","phone":"081-902-1702","line":"@rmutk_team","van_driver":"พี่วิชัย (รถตู้ 2)","van_phone":"089-222-1702","hotel":"โรงแรมบ้านวังหลัง"}' WHERE `id` = 2;
+UPDATE `rmut17_universities` SET `code` = 'RMUTTO', `color_hex` = '#EA580C', `stamp_icon_path` = 'assets/img/stamps/rmutto.svg', `host_contact_json` = '{"coordinator":"พี่ฟ้า สภานักศึกษา มทร.ตะวันออก","phone":"081-903-1703","line":"@rmutto_east","van_driver":"พี่เอก (รถตู้ 3)","van_phone":"089-333-1703","hotel":"โรงแรมปรินซ์ พาเลซ"}' WHERE `id` = 3;
+UPDATE `rmut17_universities` SET `code` = 'RMUTT', `color_hex` = '#2563EB', `stamp_icon_path` = 'assets/img/stamps/rmutt.svg', `host_contact_json` = '{"coordinator":"พี่เจมส์ กองพัฒน์ มทร.ธัญบุรี","phone":"081-904-1704","line":"@rmutt_cult","van_driver":"พี่นพ (รถตู้ 4)","van_phone":"089-444-1704","hotel":"โรงแรมรอยัล รัตนโกสินทร์"}' WHERE `id` = 4;
+UPDATE `rmut17_universities` SET `code` = 'RMUTR', `color_hex` = '#DC2626', `stamp_icon_path` = 'assets/img/stamps/rmutr.svg', `host_contact_json` = '{"coordinator":"พี่แพรว องค์การนักศึกษา มทร.รัตนโกสินทร์","phone":"081-905-1705","line":"@rmutr_17","van_driver":"พี่เก่ง (รถตู้ 5)","van_phone":"089-555-1705","hotel":"โรงแรมนูโว ซิตี้"}' WHERE `id` = 5;
+UPDATE `rmut17_universities` SET `code` = 'RMUTSB', `color_hex` = '#D97706', `stamp_icon_path` = 'assets/img/stamps/rmutsb.svg', `host_contact_json` = '{"coordinator":"พี่โอม สภานักศึกษา มทร.สุวรรณภูมิ","phone":"081-906-1706","line":"@rmutsb_team","van_driver":"พี่ศักดิ์ (รถตู้ 6)","van_phone":"089-666-1706","hotel":"โรงแรมปรินซ์ พาเลซ"}' WHERE `id` = 6;
+UPDATE `rmut17_universities` SET `code` = 'RMUTL', `color_hex` = '#0D9488', `stamp_icon_path` = 'assets/img/stamps/rmutl.svg', `host_contact_json` = '{"coordinator":"พี่เหนือ คณะทำงาน มทร.ล้านนา","phone":"081-907-1707","line":"@rmutl_lanna","van_driver":"พี่คำ (รถตู้ 7)","van_phone":"089-777-1707","hotel":"โรงแรมนูโว ซิตี้"}' WHERE `id` = 7;
+UPDATE `rmut17_universities` SET `code` = 'RMUTI', `color_hex` = '#DB2777', `stamp_icon_path` = 'assets/img/stamps/rmuti.svg', `host_contact_json` = '{"coordinator":"พี่ข้าวปุ้น องค์การนักศึกษา มทร.อีสาน","phone":"081-908-1708","line":"@rmuti_isan","van_driver":"พี่บอย (รถตู้ 8)","van_phone":"089-888-1708","hotel":"โรงแรมรอยัล รัตนโกสินทร์"}' WHERE `id` = 8;
+UPDATE `rmut17_universities` SET `code` = 'RMUTSV', `color_hex` = '#0284C7', `stamp_icon_path` = 'assets/img/stamps/rmutsv.svg', `host_contact_json` = '{"coordinator":"พี่อันดา สภานักศึกษา มทร.ศรีวิชัย","phone":"081-909-1709","line":"@rmutsv_south","van_driver":"พี่บัง (รถตู้ 9)","van_phone":"089-999-1709","hotel":"โรงแรมบ้านวังหลัง"}' WHERE `id` = 9;
+
+-- Vibe Tags 8 รายการ
+INSERT IGNORE INTO `rmut17_vibe_tags` (`id`, `slug`, `label_th`, `emoji`, `color_hex`, `sort_order`, `is_active`) VALUES
+(1, 'singer', 'สายร้องลูกทุ่ง', '🎤', '#DB2777', 1, 1),
+(2, 'dancer', 'สายแดนซ์หางเครื่อง', '💃', '#EA580C', 2, 1),
+(3, 'thai-culture', 'รักษ์วัฒนธรรมไทย', '🪷', '#D97706', 3, 1),
+(4, 'leader', 'สภา/องค์การนักศึกษา', '🏛️', '#7C3AED', 4, 1),
+(5, 'photographer', 'สายถ่ายรูป/คอนเทนต์', '📸', '#0284C7', 5, 1),
+(6, 'foodie', 'สายกิน/ตะลุยกรุง', '🍜', '#16A34A', 6, 1),
+(7, 'friendly', 'เฟรนด์ลี่ชวนคุยได้', '🤝', '#0D9488', 7, 1),
+(8, 'backstage', 'ทีมเบื้องหลัง/สตาฟ', '🎧', '#2563EB', 8, 1);
+
+-- Photobooth Frames 22 รายการ
+INSERT IGNORE INTO `rmut17_photobooth_frames`
+(`id`, `slug`, `title`, `layout_type`, `unlock_rule`, `unlock_university_id`, `unlock_stamp_count`, `overlay_path`, `accent_color`, `sort_order`, `is_active`) VALUES
+(1, 'event-free-single', '๙ ราชมงคล ครั้งที่ ๑๗ (เดี่ยว)', 'SINGLE', 'FREE', NULL, NULL, NULL, '#7C3AED', 1, 1),
+(2, 'event-free-4cut', '๙ ราชมงคล ครั้งที่ ๑๗ (4-Cut)', 'FOUR_CUT', 'FREE', NULL, NULL, NULL, '#D97706', 2, 1),
+(3, 'rmutp-single', 'มทร.พระนคร เจ้าภาพ (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 1, NULL, NULL, '#7C3AED', 3, 1),
+(4, 'rmutp-4cut', 'มทร.พระนคร เจ้าภาพ (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 1, NULL, NULL, '#7C3AED', 4, 1),
+(5, 'rmutk-single', 'มทร.กรุงเทพ (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 2, NULL, NULL, '#16A34A', 5, 1),
+(6, 'rmutk-4cut', 'มทร.กรุงเทพ (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 2, NULL, NULL, '#16A34A', 6, 1),
+(7, 'rmutto-single', 'มทร.ตะวันออก (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 3, NULL, NULL, '#EA580C', 7, 1),
+(8, 'rmutto-4cut', 'มทร.ตะวันออก (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 3, NULL, NULL, '#EA580C', 8, 1),
+(9, 'rmutt-single', 'มทร.ธัญบุรี (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 4, NULL, NULL, '#2563EB', 9, 1),
+(10, 'rmutt-4cut', 'มทร.ธัญบุรี (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 4, NULL, NULL, '#2563EB', 10, 1),
+(11, 'rmutr-single', 'มทร.รัตนโกสินทร์ (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 5, NULL, NULL, '#DC2626', 11, 1),
+(12, 'rmutr-4cut', 'มทร.รัตนโกสินทร์ (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 5, NULL, NULL, '#DC2626', 12, 1),
+(13, 'rmutsb-single', 'มทร.สุวรรณภูมิ (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 6, NULL, NULL, '#D97706', 13, 1),
+(14, 'rmutsb-4cut', 'มทร.สุวรรณภูมิ (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 6, NULL, NULL, '#D97706', 14, 1),
+(15, 'rmutl-single', 'มทร.ล้านนา (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 7, NULL, NULL, '#0D9488', 15, 1),
+(16, 'rmutl-4cut', 'มทร.ล้านนา (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 7, NULL, NULL, '#0D9488', 16, 1),
+(17, 'rmuti-single', 'มทร.อีสาน (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 8, NULL, NULL, '#DB2777', 17, 1),
+(18, 'rmuti-4cut', 'มทร.อีสาน (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 8, NULL, NULL, '#DB2777', 18, 1),
+(19, 'rmutsv-single', 'มทร.ศรีวิชัย (เดี่ยว)', 'SINGLE', 'STAMP_UNI', 9, NULL, NULL, '#0284C7', 19, 1),
+(20, 'rmutsv-4cut', 'มทร.ศรีวิชัย (4-Cut)', 'FOUR_CUT', 'STAMP_UNI', 9, NULL, NULL, '#0284C7', 20, 1),
+(21, 'secret-5-stamps', 'กรอบลับ: มิตรภาพ ๕ ราชมงคล', 'FOUR_CUT', 'STAMP_COUNT', NULL, 5, NULL, '#B45309', 21, 1),
+(22, 'secret-9-stamps', 'กรอบทองตำนาน: ครบทั้ง ๙ ราชมงคล', 'FOUR_CUT', 'STAMP_COUNT', NULL, 9, NULL, '#EAB308', 22, 1);
+
+-- รอบเช็กอิน 4 รอบหลัก
+INSERT IGNORE INTO `rmut17_checkin_sessions` (`id`, `code`, `title`, `venue`, `starts_at`, `ends_at`, `is_active`) VALUES
+(1, 'REG-DAY1', 'ลงทะเบียนรับ AD Card และเสื้อโครงการ', 'มทร.พระนคร ศูนย์เทเวศร์', '2027-03-31 12:30:00', '2027-03-31 17:00:00', 1),
+(2, 'SEM-DAY2', 'พิธีเปิดสัมมนาและลงนาม MOA ๙ มทร.', 'ศูนย์โชติเวช ชั้น ๔', '2027-04-01 08:30:00', '2027-04-01 17:00:00', 1),
+(3, 'OPEN-DAY3', 'พิธีถวายพระพรฯ และพิธีเปิดคืนวัฒนธรรม ๙ ราชมงคล', 'ลานคนเมือง ศาลาว่าการ กทม.', '2027-04-02 17:00:00', '2027-04-02 22:00:00', 1),
+(4, 'CONTEST-FINALE', 'การประกวดขับร้องเพลงลูกทุ่ง รอบชิงชนะเลิศ', 'ลานคนเมือง ศาลาว่าการ กทม.', '2027-04-04 17:00:00', '2027-04-04 22:30:00', 1);
+
+-- คู่มือเอาตัวรอดในงาน
+INSERT IGNORE INTO `rmut17_survival_items` (`id`, `category`, `title`, `subtitle`, `detail`, `meta_json`, `sort_order`, `is_active`) VALUES
+(1, 'WIFI', 'RMUTP-Cultural17-Guest', 'รหัสผ่าน: rmutp2570', 'ใช้งานได้บริเวณอาคารกิจการนักศึกษา ศูนย์เทเวศร์ และศูนย์โชติเวช ชั้น ๔', '{"ssid":"RMUTP-Cultural17-Guest","pass":"rmutp2570"}', 1, 1),
+(2, 'SHUTTLE', 'รถตู้รับ–ส่ง ศูนย์เทเวศร์ ⇄ ลานคนเมือง', 'ออกทุกๆ ๓๐ นาที (๑๖.๐๐ – ๒๒.๓๐ น.)', 'จุดขึ้นรถ: หน้าประตูใหญ่ มทร.พระนคร ศูนย์เทเวศร์ และจุดจอดหน้าศาลาว่าการ กทม.', '{"interval_min":30}', 2, 1),
+(3, 'PLACE', 'จุดพยาบาลและห้องพักนักแสดง', 'ลานคนเมือง เต็นท์อำนวยการฝั่งซ้าย', 'มีพยาบาลวิชาชีพ น้ำดื่ม และจุดเปลี่ยนชุดการแสดงสำหรับทั้ง ๙ มทร.', '{"zone":"ลานคนเมือง"}', 3, 1),
+(4, 'EMERGENCY', 'ศูนย์ประสานงานฉุกเฉินเจ้าภาพ (๒๔ ชม.)', 'โทร 02-665-3777 ต่อ 6300 / 1669', 'แจ้งเหตุฉุกเฉิน เจ็บป่วย หรือประสานรถตู้ฉุกเฉินได้ทันที', '{"phone":"02-665-3777"}', 4, 1),
+(5, 'MAP', 'แผนที่จุดสำคัญรอบเกาะรัตนโกสินทร์', 'ศูนย์เทเวศร์ · ศูนย์โชติเวช · ลานคนเมือง', 'เปิดดูพิกัด Google Maps ของสถานที่จัดงานทั้ง ๓ จุดหลัก', '{"lat":13.7525,"lng":100.5015}', 5, 1);
+
+-- บัตรทดสอบ 4 ใบสำหรับ localhost
+INSERT IGNORE INTO `rmut17_cards`
+(`id`, `qr_token`, `card_serial`, `status`, `card_type`, `assigned_role`, `university_id`, `preassigned_name`, `verify_code_hash`, `notes`) VALUES
+(1, 'k7m3x9p', 'LD-8K4M2P', 'UNCLAIMED', 'STANDARD', 'LEADER', 1, NULL, NULL, 'บัตรทดสอบ LEADER (UNCLAIMED)'),
+(2, 'v4n8q2w', 'PF-3N9X7Q', 'PRE_ASSIGNED', 'STANDARD', 'PERFORMER', 7, 'นักแสดงทดสอบ มทร.ล้านนา', '$2y$10$ggvIm9jhZcyA2305Fu7oM.fU.FJ0WIBw.1LGc1.qHPdeG4pCIBZIq', 'บัตรทดสอบ PERFORMER (PRE_ASSIGNED รหัส 1234)'),
+(3, 'r9t5y6h', 'ST-9A2B4C', 'UNCLAIMED', 'STANDARD', 'STAFF', 1, NULL, NULL, 'บัตรทดสอบ STAFF (UNCLAIMED)'),
+(4, 'z2c6b4d', 'SP-5M7W8R', 'UNCLAIMED', 'SPARE', 'PERFORMER', NULL, NULL, NULL, 'บัตรสำรอง SPARE (UNCLAIMED)');

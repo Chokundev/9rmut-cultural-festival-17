@@ -26,6 +26,7 @@ $ytUrl = setting('youtube_url', '');
     <div>
       <h4>ข้อมูลเพิ่มเติม</h4>
       <ul>
+        <li><a href="<?= e(base_url('pass.php')) ?>">My Pass · บัตรประจำตัวดิจิทัล</a></li>
         <li><a href="<?= e(base_url('universities.php')) ?>">เครือข่าย ๙ มหาวิทยาลัยเทคโนโลยีราชมงคล</a></li>
         <li><a href="<?= e(base_url('downloads.php')) ?>">ดาวน์โหลดเอกสารและไฟล์โลโก้</a></li>
         <li><a href="<?= e(base_url('admin/login.php')) ?>">เข้าสู่ระบบผู้ดูแล</a></li>
@@ -52,6 +53,7 @@ $ytUrl = setting('youtube_url', '');
 </footer>
 
 <div class="mobile-cta" id="mobileCta">
+  <a class="btn btn-tonal btn-mypass-mobile" href="<?= e(base_url('pass.php')) ?>"><svg><use href="#i-pass"/></svg>My Pass</a>
   <a class="btn btn-gold js-gallery" href="<?= e($galleryUrl) ?>" target="_blank" rel="noopener"><svg><use href="#i-photo"/></svg>รับรูปภาพกิจกรรม</a>
 </div>
 

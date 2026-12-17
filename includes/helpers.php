@@ -58,6 +58,20 @@ function base_url(string $path = ''): string
     return $path === '' ? ($cfgBase ?: '/') : ($cfgBase . '/' . $path);
 }
 
+function absolute_url(string $path = ''): string
+{
+    $url = base_url($path);
+    if (preg_match('~^https?://~i', $url)) {
+        return $url;
+    }
+    $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+        || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+    $scheme = $https ? 'https' : 'http';
+    $host = $_SERVER['HTTP_HOST'] ?? 'localhost';
+    $rel = str_starts_with($url, '/') ? $url : ('/' . $url);
+    return $scheme . '://' . $host . $rel;
+}
+
 function get_settings(): array
 {
     static $settings = null;
