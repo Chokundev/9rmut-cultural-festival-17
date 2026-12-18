@@ -90,7 +90,7 @@ require __DIR__ . '/includes/header.php';
     </div>
     <div class="hero-art">
       <span class="halo" aria-hidden="true"></span>
-      <img src="<?= e(base_url('assets/img/temp/logo-event.webp')) ?>" width="941" height="745" alt="โลโก้งาน ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย ครั้งที่ ๑๗ — เลข ๙ ไทย เสาชิงช้า และพระปรางค์วัดอรุณ">
+      <img src="<?= e(base_url('assets/img/temp/logo-event.webp')) ?>" width="980" height="880" alt="โลโก้งาน ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย ครั้งที่ ๑๗ — เลข ๙ ไทย เสาชิงช้า และพระปรางค์วัดอรุณ">
     </div>
   </div>
 
@@ -237,7 +237,7 @@ require __DIR__ . '/includes/header.php';
       <a class="specimen reveal" href="<?= e(base_url('about.php')) ?>#logo">
         <span class="specimen-art">
           <span class="specimen-idx" aria-hidden="true">๐๑</span>
-          <img src="<?= e(base_url('assets/img/temp/logo-event.webp')) ?>" alt="โลโก้การจัดงาน ครั้งที่ ๑๗" width="941" height="745">
+          <img src="<?= e(base_url('assets/img/temp/logo-event.webp')) ?>" alt="โลโก้การจัดงาน ครั้งที่ ๑๗" width="980" height="880">
         </span>
         <span class="specimen-meta">
           <small>อัตลักษณ์เจ้าภาพ · ครั้งที่ ๑๗</small>
@@ -248,7 +248,7 @@ require __DIR__ . '/includes/header.php';
       <a class="specimen reveal" href="<?= e(base_url('about.php')) ?>#emblem">
         <span class="specimen-art">
           <span class="specimen-idx" aria-hidden="true">๐๒</span>
-          <img src="<?= e(base_url('assets/img/temp/emblem-full.webp')) ?>" alt="ตราสัญลักษณ์ ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย" width="700" height="700">
+          <img src="<?= e(base_url('assets/img/temp/emblem-full.webp')) ?>" alt="ตราสัญลักษณ์ ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย" width="862" height="1003">
         </span>
         <span class="specimen-meta">
           <small>สัญลักษณ์ประจำโครงการ</small>
@@ -259,7 +259,7 @@ require __DIR__ . '/includes/header.php';
       <a class="specimen specimen-scepter reveal" href="<?= e(base_url('about.php')) ?>#scepter">
         <span class="specimen-art">
           <span class="specimen-idx" aria-hidden="true">๐๓</span>
-          <img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt="คฑาวัฒนธรรม" width="500" height="625">
+          <img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt="คฑาวัฒนธรรม" width="512" height="1024">
         </span>
         <span class="specimen-meta">
           <small>เกียรติยศแห่งการสืบสาน</small>
@@ -416,7 +416,7 @@ require __DIR__ . '/includes/header.php';
 
   <!-- Giant scepter emerging dramatically half-cropped from the left viewport edge -->
   <div class="scepter-peek" aria-hidden="true">
-    <img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt="" width="500" height="625">
+    <img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt="" width="512" height="1024">
   </div>
 
   <div class="container scepter-grid">
