@@ -100,14 +100,12 @@ INSERT IGNORE INTO `rmut17_downloads` (`id`, `title`, `file_path`, `file_type`, 
 (4, 'ไฟล์โลโก้และตราสัญลักษณ์', NULL, 'ZIP', 'สำหรับสื่อประชาสัมพันธ์', 4, 1);
 
 
--- ภาพสไลด์ Carousel ๖ ภาพ (ดึงจากเอกสารคอนเซปต์จริง)
+-- ภาพสไลด์ Carousel ๔ ภาพ (ภาพบรรยากาศจริง)
 INSERT IGNORE INTO `rmut17_gallery_slides` (`id`, `title`, `caption`, `image_path`, `sort_order`, `is_published`) VALUES
-(1, 'พิธีเปิดและคฑาวัฒนธรรม', 'ความร่วมมืออันทรงเกียรติของ ๙ มหาวิทยาลัยเทคโนโลยีราชมงคล', 'assets/img/gallery/slide-01-opening.jpg', 1, 1),
-(2, 'พิธีส่งมอบคฑาวัฒนธรรม', 'ส่งต่อภารกิจเจ้าภาพจากรุ่นสู่รุ่นอย่างสมเกียรติ', 'assets/img/gallery/slide-02-handover.jpg', 2, 1),
-(3, 'คณะผู้บริหารและนักศึกษา ๙ มทร.', 'พลังเครือข่ายนักศึกษาและผู้บริหารจากทั้ง ๙ แห่ง', 'assets/img/gallery/slide-03-delegation.jpg', 3, 1),
-(4, 'เกาะรัตนโกสินทร์', 'ทัศนศึกษาแหล่งเรียนรู้ทางประวัติศาสตร์และศิลปวัฒนธรรม', 'assets/img/gallery/slide-04-rattanakosin.jpg', 4, 1),
-(5, 'อัตลักษณ์และเสื้อโครงการ ครั้งที่ ๑๗', 'ลวดลายพระปรางค์วัดอรุณฯ เสาชิงช้า และสายน้ำเจ้าพระยา', 'assets/img/gallery/slide-05-shirt.jpg', 5, 1),
-(6, 'ถ้วยรางวัลพระราชทาน', 'ถ้วยพระราชทาน สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ', 'assets/img/gallery/slide-06-trophy.jpg', 6, 1);
+(1, 'พิธีรับมอบคฑาวัฒนธรรม', 'คณะผู้บริหารและตัวแทนนักศึกษา มทร.พระนคร รับมอบคฑาวัฒนธรรมเจ้าภาพครั้งที่ ๑๗', 'assets/img/gallery/gallery-01-handover.webp', 1, 1),
+(2, 'การแสดงศิลปวัฒนธรรมอัญเชิญคฑา', 'นาฏศิลป์ไทยอันวิจิตรงดงาม ผสานอัตลักษณ์ความเป็นไทยแห่ง ๙ ราชมงคล', 'assets/img/gallery/gallery-02-performance.webp', 2, 1),
+(3, 'การประกวดขับร้องเพลงลูกทุ่ง', 'ตัวแทนนักศึกษาจาก ๙ มทร. ประชันเสียงร้องบนเวทีกลางท่ามกลางแสงสีตระการตา', 'assets/img/gallery/gallery-03-contest.webp', 3, 1),
+(4, 'พิธีมอบถ้วยพระราชทานและรางวัล', 'ความภาคภูมิใจของผู้ชนะการประกวดและคณะผู้บริหารจากมหาวิทยาลัยเทคโนโลยีราชมงคลทั้ง ๙ แห่ง', 'assets/img/gallery/gallery-04-awards.webp', 4, 1);
 
 -- อัปเดต 9 มทร. (code, color_hex, stamp_icon_path, host_contact_json)
 UPDATE `rmut17_universities` SET `code` = 'RMUTP', `color_hex` = '#7C3AED', `stamp_icon_path` = 'assets/img/stamps/rmutp.svg', `host_contact_json` = '{"coordinator":"พี่ต้น กองพัฒน์ มทร.พระนคร","phone":"081-901-1701","line":"@rmutp_host17","van_driver":"พี่สมชาย (รถตู้เจ้าภาพ 1)","van_phone":"089-111-1701","hotel":"โรงแรมรอยัล รัตนโกสินทร์"}' WHERE `id` = 1;
