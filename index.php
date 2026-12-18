@@ -195,37 +195,88 @@ require __DIR__ . '/includes/header.php';
   </div>
 </section>
 
-<!-- ===================== CONCEPT ===================== -->
-<section class="section band-ivory" id="about">
+<!-- ===================== CONCEPT (Editorial Asymmetric Spread) ===================== -->
+<section class="section band-ivory concept-section" id="about">
   <div class="container">
-    <div class="section-head wide reveal">
-      <span class="eyebrow center">แนวคิดการจัดงาน</span>
-      <h2>ราชมงคลรวมใจภักดิ์ รักษ์สานศิลป์แผ่นดินสยาม</h2>
-      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
-      <p>มหาวิทยาลัยเทคโนโลยีราชมงคลทั้ง ๙ แห่ง ร่วมจัดกิจกรรมเฉลิมพระเกียรติด้านศิลปวัฒนธรรม และร่วมสืบสานความเป็นไทยให้เจริญรุ่งเรือง</p>
+    <div class="concept-spread">
+      <div class="concept-lead reveal">
+        <span class="eyebrow">แนวคิดการจัดงาน · ครั้งที่ ๑๗</span>
+        <h2>ราชมงคลรวมใจภักดิ์<br><span class="accent-gold">รักษ์สานศิลป์</span><br>แผ่นดินสยาม</h2>
+        <p>มหาวิทยาลัยเทคโนโลยีราชมงคลทั้ง ๙ แห่ง ร่วมจัดกิจกรรมเฉลิมพระเกียรติด้านศิลปวัฒนธรรม และร่วมสืบสานความเป็นไทยให้เจริญรุ่งเรืองสืบไป</p>
+        <div class="concept-cta">
+          <a class="btn btn-tonal" href="<?= e(base_url('about.php')) ?>">อ่านแนวคิดและอัตลักษณ์ทั้งหมด<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <ol class="pillars-editorial">
+        <li class="pillar-row reveal">
+          <span class="pillar-idx" aria-hidden="true">๐๑</span>
+          <div>
+            <h3>ราชมงคลรวมใจภักดิ์</h3>
+            <p>การรวมใจเป็นหนึ่งเดียว เพื่อแสดงความจงรักภักดีต่อสถาบันพระมหากษัตริย์ และร่วมเฉลิมพระเกียรติในโอกาสทรงเจริญพระชนมายุ ๗๒ พรรษา</p>
+          </div>
+        </li>
+        <li class="pillar-row reveal">
+          <span class="pillar-idx" aria-hidden="true">๐๒</span>
+          <div>
+            <h3>รักษ์สานศิลป์</h3>
+            <p>การอนุรักษ์ สืบสาน และต่อยอดงานศิลปะ วัฒนธรรม คีตศิลป์ และทัศนศิลป์ ไม่ให้สูญหายไปตามกาลเวลา</p>
+          </div>
+        </li>
+        <li class="pillar-row reveal">
+          <span class="pillar-idx" aria-hidden="true">๐๓</span>
+          <div>
+            <h3>แผ่นดินสยาม</h3>
+            <p>ผืนแผ่นดินไทยที่มีประวัติศาสตร์ และรากเหง้าทางวัฒนธรรมอันยาวนาน เชื่อมโยงภูมิปัญญาจากทุกภูมิภาค</p>
+          </div>
+        </li>
+      </ol>
     </div>
 
-    <div class="pillars">
-      <article class="pillar reveal"><span class="num">๑</span><h3>ราชมงคลรวมใจภักดิ์</h3><p>การรวมใจเป็นหนึ่งเดียว เพื่อแสดงความจงรักภักดีต่อสถาบันพระมหากษัตริย์ และร่วมเฉลิมพระเกียรติในโอกาสทรงเจริญพระชนมายุ ๗๒ พรรษา</p></article>
-      <article class="pillar reveal"><span class="num">๒</span><h3>รักษ์สานศิลป์</h3><p>การอนุรักษ์ สืบสาน และต่อยอดงานศิลป วัฒนธรรม คีตศิลป์ และทัศนศิลป์ ไม่ให้สูญหายไปตามกาลเวลา</p></article>
-      <article class="pillar reveal"><span class="num">๓</span><h3>แผ่นดินสยาม</h3><p>ผืนแผ่นดินไทยที่มีประวัติศาสตร์ และรากเหง้าทางวัฒนธรรมอันยาวนาน</p></article>
+    <div class="symbols-gallery">
+      <a class="specimen reveal" href="<?= e(base_url('about.php')) ?>#logo">
+        <span class="specimen-art">
+          <span class="specimen-idx" aria-hidden="true">๐๑</span>
+          <img src="<?= e(base_url('assets/img/temp/logo-event.webp')) ?>" alt="โลโก้การจัดงาน ครั้งที่ ๑๗" width="941" height="745">
+        </span>
+        <span class="specimen-meta">
+          <small>อัตลักษณ์เจ้าภาพ · ครั้งที่ ๑๗</small>
+          <h4>โลโก้การจัดงาน</h4>
+          <p>เลข ๙ ไทย พระปรางค์วัดอรุณ เสาชิงช้า และสายน้ำเจ้าพระยาสีทอง</p>
+        </span>
+      </a>
+      <a class="specimen reveal" href="<?= e(base_url('about.php')) ?>#emblem">
+        <span class="specimen-art">
+          <span class="specimen-idx" aria-hidden="true">๐๒</span>
+          <img src="<?= e(base_url('assets/img/temp/emblem-full.webp')) ?>" alt="ตราสัญลักษณ์ ๙ ราชมงคลร่วมใจสืบสานวัฒนธรรมไทย" width="700" height="700">
+        </span>
+        <span class="specimen-meta">
+          <small>สัญลักษณ์ประจำโครงการ</small>
+          <h4>ตราสัญลักษณ์ ๙ ราชมงคลฯ</h4>
+          <p>ต้นไม้หยั่งรากผสานเลข ๙ สื่อถึงวัฒนธรรมไทยที่งอกงามผ่านกาลเวลา</p>
+        </span>
+      </a>
+      <a class="specimen specimen-scepter reveal" href="<?= e(base_url('about.php')) ?>#scepter">
+        <span class="specimen-art">
+          <span class="specimen-idx" aria-hidden="true">๐๓</span>
+          <img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt="คฑาวัฒนธรรม" width="500" height="625">
+        </span>
+        <span class="specimen-meta">
+          <small>เกียรติยศแห่งการสืบสาน</small>
+          <h4>คฑาวัฒนธรรม</h4>
+          <p>สัญลักษณ์อันทรงเกียรติในการส่งต่อเจ้าภาพ ๙ มทร.</p>
+        </span>
+      </a>
     </div>
-
-    <div class="symbols">
-      <a class="symbol reveal" href="<?= e(base_url('about.php')) ?>#logo"><span class="thumb"><img src="<?= e(base_url('assets/img/temp/logo-event.webp')) ?>" alt=""></span><span><h4>โลโก้การจัดงาน</h4><p>เลข ๙ ไทย พระปรางค์วัดอรุณ เสาชิงช้า และสายน้ำเจ้าพระยาสีทอง</p></span></a>
-      <a class="symbol reveal" href="<?= e(base_url('about.php')) ?>#emblem"><span class="thumb"><img src="<?= e(base_url('assets/img/temp/emblem.webp')) ?>" alt=""></span><span><h4>ตราสัญลักษณ์</h4><p>ต้นไม้หยั่งรากผสานเลข ๙ สื่อถึงวัฒนธรรมไทยที่งอกงามผ่านกาลเวลา</p></span></a>
-      <a class="symbol reveal" href="<?= e(base_url('about.php')) ?>#scepter"><span class="thumb"><img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt=""></span><span><h4>คฑาวัฒนธรรม</h4><p>สัญลักษณ์อันทรงเกียรติแห่งความร่วมมือของ ๙ มทร.</p></span></a>
-    </div>
-    <p class="more reveal"><a class="btn btn-tonal" href="<?= e(base_url('about.php')) ?>">อ่านความหมายทั้งหมด<svg><use href="#i-arrow"/></svg></a></p>
   </div>
 </section>
 
 <div class="river-bridge" aria-hidden="true"><svg class="river"><use href="#river"/></svg></div>
 
-<!-- ===================== LIVE ===================== -->
+<!-- ===================== LIVE (Editorial Cinema + Ledger) ===================== -->
 <section class="section band-cream" id="live">
-  <div class="container live-grid">
-    <div class="reveal">
+  <div class="container live-editorial">
+    <div class="live-stage reveal">
       <?php if ($liveEmbed): ?>
         <div class="live-embed">
           <iframe src="<?= e($liveEmbed) ?>" title="ถ่ายทอดสดกิจกรรม" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
@@ -236,80 +287,112 @@ require __DIR__ . '/includes/header.php';
         </div>
       <?php endif; ?>
     </div>
-    <div class="live-info reveal">
+    <div class="live-ledger reveal">
       <span class="badge <?= $liveEmbed ? '' : 'off' ?>"><?= $liveEmbed ? 'กำลังถ่ายทอดสด' : 'ยังไม่เริ่มถ่ายทอดสด' ?></span>
       <h3>รับชมการถ่ายทอดสด</h3>
-      <ul>
-        <li><b>๒ เม.ย.</b><span>พิธีถวายพระพรชัยมงคล พิธีเปิด และการแสดง ๙ ราชมงคล</span></li>
-        <li><b>๓ เม.ย.</b><span>ประกวดขับร้องเพลงลูกทุ่ง ประเภทบุคคล</span></li>
-        <li><b>๔ เม.ย.</b><span>ประกวดขับร้องเพลงลูกทุ่ง ประเภททีม</span></li>
-      </ul>
+      <ol class="live-dates">
+        <li><span class="ld-day">๐๒<small>เม.ย.</small></span><span class="ld-text">พิธีถวายพระพรชัยมงคล พิธีเปิด และการแสดง ๙ ราชมงคล</span></li>
+        <li><span class="ld-day">๐๓<small>เม.ย.</small></span><span class="ld-text">ประกวดขับร้องเพลงลูกทุ่ง ประเภทบุคคล</span></li>
+        <li><span class="ld-day">๐๔<small>เม.ย.</small></span><span class="ld-text">ประกวดขับร้องเพลงลูกทุ่ง ประเภททีม พร้อมหางเครื่อง</span></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- ===================== SCHEDULE ===================== -->
+<!-- ===================== SCHEDULE (Editorial Index) ===================== -->
 <section class="section band-ivory" id="schedule">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow center">กำหนดการ</span>
-      <h2>๖ วันแห่งการสืบสานวัฒนธรรม</h2>
-      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    <div class="section-split reveal">
+      <div>
+        <span class="eyebrow">กำหนดการ</span>
+        <h2>๖ วันแห่งการสืบสานวัฒนธรรม</h2>
+      </div>
+      <div class="section-split-right">
+        <p>เลือกวันเพื่อดูลำดับพิธีการ การแสดง ฐานเรียนรู้ภูมิปัญญา และการประกวดขับร้องเพลงลูกทุ่งตลอดทั้งงาน</p>
+        <a class="text-cta" href="<?= e(base_url('schedule.php')) ?>">กำหนดการฉบับเต็ม<svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
     <div class="days reveal" role="tablist" aria-label="เลือกวัน" id="days"></div>
     <div class="panel reveal" role="tabpanel" id="panel" aria-live="polite"></div>
-    <p class="more reveal"><a class="btn btn-tonal" href="<?= e(base_url('schedule.php')) ?>">กำหนดการฉบับเต็ม<svg><use href="#i-arrow"/></svg></a></p>
   </div>
 </section>
 
-<!-- ===================== CONTEST ===================== -->
+<!-- ===================== CONTEST (Asymmetric Staggered Slabs) ===================== -->
 <section class="section band-cream" id="contest">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow center">การประกวด</span>
-      <h2>ประกวดขับร้องเพลงลูกทุ่ง</h2>
-      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
-      <p>ตัวแทนนักศึกษาจาก ๙ มหาวิทยาลัยเทคโนโลยีราชมงคล ชิงถ้วยพระราชทาน ณ เวทีกลาง ลานคนเมือง</p>
+  <div class="container contest-spread">
+    <div class="contest-lead reveal">
+      <span class="eyebrow">การประกวด · เวทีกลาง ลานคนเมือง</span>
+      <h2>ประกวดขับร้อง<br>เพลงลูกทุ่ง</h2>
+      <p>ตัวแทนนักศึกษาจาก ๙ มหาวิทยาลัยเทคโนโลยีราชมงคล ชิงถ้วยพระราชทาน ณ เวทีกลาง ลานคนเมือง ศาลาว่าการกรุงเทพมหานคร</p>
+      <a class="btn btn-tonal" href="<?= e(base_url('contest.php')) ?>">เกณฑ์และผลการประกวด<svg><use href="#i-arrow"/></svg></a>
     </div>
-    <div class="contest-grid">
-      <article class="contest reveal">
-        <span class="when"><svg width="18" height="18"><use href="#i-cal"/></svg>เสาร์ ๓ เม.ย. ๒๕๗๐ · ๑๘.๐๐ น.</span>
+
+    <div class="contest-slabs">
+      <article class="contest-slab reveal">
+        <span class="slab-num" aria-hidden="true">๓</span>
+        <span class="when"><svg width="16" height="16"><use href="#i-cal"/></svg>เสาร์ ๓ เมษายน ๒๕๗๐ · ๑๘.๐๐ น.</span>
         <h3>ประเภทบุคคล (ชาย – หญิง)</h3>
-        <p>ตัวแทนนักร้องเดี่ยวชายและหญิงจาก ๙ มทร. ประกาศผลภายในคืนเดียวกัน</p>
+        <p>ตัวแทนนักร้องเดี่ยวชายและหญิงจาก ๙ มทร. ประชันเสียงร้องบนเวทีกลาง ประกาศผลภายในคืนเดียวกัน</p>
       </article>
-      <article class="contest reveal">
-        <span class="when"><svg width="18" height="18"><use href="#i-cal"/></svg>อาทิตย์ ๔ เม.ย. ๒๕๗๐ · ๑๘.๐๐ น.</span>
+      <article class="contest-slab is-offset reveal">
+        <span class="slab-num" aria-hidden="true">๔</span>
+        <span class="when"><svg width="16" height="16"><use href="#i-cal"/></svg>อาทิตย์ ๔ เมษายน ๒๕๗๐ · ๑๘.๐๐ น.</span>
         <h3>ประเภททีม พร้อมหางเครื่อง</h3>
-        <p>การแสดงเต็มรูปแบบของนักร้องและแดนซ์เซอร์ ประกาศผลและมอบถ้วยพระราชทานในคืนเดียวกัน</p>
+        <p>การแสดงเต็มรูปแบบของนักร้องและทีมแดนซ์เซอร์สุดตระการตา ประกาศผลและมอบถ้วยพระราชทานในคืนเดียวกัน</p>
       </article>
     </div>
-    <p class="more reveal"><a class="btn btn-tonal" href="<?= e(base_url('contest.php')) ?>">เกณฑ์และผลการประกวด<svg><use href="#i-arrow"/></svg></a></p>
   </div>
 </section>
 
-<!-- Full-bleed Awards Band -->
+<!-- Full-bleed Awards Band (Monumental Editorial Plaque) -->
 <section class="band-purple awards-band">
-  <div class="container">
-    <div class="awards-head reveal">
-      <span class="eyebrow eyebrow-dark center">ถ้วยพระราชทาน</span>
-      <h3>รางวัลการประกวดประเภททีม</h3>
+  <div class="container awards-spread">
+    <div class="awards-lead reveal">
+      <span class="eyebrow eyebrow-dark">ถ้วยพระราชทาน</span>
+      <h3>รางวัลการประกวด<br>ประเภททีม</h3>
       <p>ถ้วยพระราชทาน สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี พร้อมถ้วยรางวัลรองชนะเลิศอันดับ ๑ และ ๒</p>
     </div>
-    <div class="award-list">
-      <div class="award reveal"><svg><use href="#i-trophy"/></svg><h4>ชนะเลิศการแข่งขัน</h4><p>ขับร้องเพลงลูกทุ่งพร้อมหางเครื่อง</p></div>
-      <div class="award reveal"><svg><use href="#i-mic"/></svg><h4>นักร้องยอดเยี่ยม</h4><p>ชนะเลิศ รองชนะเลิศอันดับ ๑ และ ๒</p></div>
-      <div class="award reveal"><svg><use href="#i-flower"/></svg><h4>ทีมแดนซ์เซอร์ยอดเยี่ยม</h4><p>ชนะเลิศ รองชนะเลิศอันดับ ๑ และ ๒</p></div>
-    </div>
+    <ol class="awards-index">
+      <li class="award-row reveal">
+        <span class="award-idx">๐๑</span>
+        <div class="award-copy">
+          <h4>ชนะเลิศการแข่งขัน</h4>
+          <p>ขับร้องเพลงลูกทุ่งพร้อมหางเครื่อง — ถ้วยพระราชทาน</p>
+        </div>
+        <svg class="award-ico" aria-hidden="true"><use href="#i-trophy"/></svg>
+      </li>
+      <li class="award-row reveal">
+        <span class="award-idx">๐๒</span>
+        <div class="award-copy">
+          <h4>นักร้องยอดเยี่ยม</h4>
+          <p>รางวัลชนะเลิศ รองชนะเลิศอันดับ ๑ และ ๒</p>
+        </div>
+        <svg class="award-ico" aria-hidden="true"><use href="#i-mic"/></svg>
+      </li>
+      <li class="award-row reveal">
+        <span class="award-idx">๐๓</span>
+        <div class="award-copy">
+          <h4>ทีมแดนซ์เซอร์ยอดเยี่ยม</h4>
+          <p>รางวัลชนะเลิศ รองชนะเลิศอันดับ ๑ และ ๒</p>
+        </div>
+        <svg class="award-ico" aria-hidden="true"><use href="#i-flower"/></svg>
+      </li>
+    </ol>
   </div>
 </section>
 
 <!-- ===================== 9 RMUT ===================== -->
-<section class="section band-ivory" id="rmut">
+<section class="section band-ivory rmut-section" id="rmut">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow center">เครือข่าย ๙ มทร.</span>
-      <h2>มหาวิทยาลัยเทคโนโลยีราชมงคล ๙ แห่ง</h2>
-      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    <div class="section-split reveal">
+      <div>
+        <span class="eyebrow">เครือข่าย ๙ มทร.</span>
+        <h2>มหาวิทยาลัยเทคโนโลยีราชมงคล ๙ แห่ง</h2>
+      </div>
+      <div class="section-split-right">
+        <p>ผนึกกำลัง ๙ สถาบันจากทุกภูมิภาคทั่วประเทศ ร่วมถ่ายทอดอัตลักษณ์ท้องถิ่นและสืบสานวัฒนธรรมไทย</p>
+        <a class="text-cta" href="<?= e(base_url('universities.php')) ?>">ดูรายละเอียด ๙ มทร.<svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
     <img class="logos-strip reveal" src="<?= e(base_url('assets/img/temp/rmut-9-logos.webp')) ?>" width="1292" height="193" alt="ตราของมหาวิทยาลัยเทคโนโลยีราชมงคลทั้ง ๙ แห่ง">
     <div class="unis">
@@ -317,43 +400,86 @@ require __DIR__ . '/includes/header.php';
         $cls = $u['is_host'] ? 'host' : ($u['is_next_host'] ? 'next' : '');
       ?>
       <div class="uni reveal <?= $cls ?>">
-        <span class="n"><?= e(th_digits($idx + 1)) ?></span>
+        <span class="n"><?= e(th_digits(str_pad((string)($idx + 1), 2, '0', STR_PAD_LEFT))) ?></span>
         <span><b><?= e($u['short_name']) ?></b><small><?= e($u['province']) ?></small></span>
         <?php if ($u['is_host']): ?><span class="pill">เจ้าภาพ</span><?php elseif ($u['is_next_host']): ?><span class="pill">เจ้าภาพครั้งถัดไป</span><?php endif; ?>
       </div>
       <?php endforeach; ?>
     </div>
-    <div class="handover reveal">
-      <img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt="คฑาวัฒนธรรม" width="64" height="80">
-      <p><b>พิธีส่งมอบคฑาวัฒนธรรม</b> — ในคืนพิธีเปิด ๒ เมษายน ๒๕๗๐ มทร.พระนคร ในฐานะเจ้าภาพครั้งที่ ๑๗ จะส่งมอบคฑาวัฒนธรรมให้ <b>มทร.ล้านนา</b> เจ้าภาพครั้งต่อไป</p>
+  </div>
+</section>
+
+<!-- ===================== ARTISTIC HALF-BLEED CULTURAL BATON ===================== -->
+<section class="scepter-bleed" id="scepter-handover" aria-labelledby="scepterTitle">
+  <span class="scepter-glow" aria-hidden="true"></span>
+  <span class="scepter-watermark" aria-hidden="true">๑๗</span>
+
+  <!-- Giant scepter emerging dramatically half-cropped from the left viewport edge -->
+  <div class="scepter-peek" aria-hidden="true">
+    <img src="<?= e(base_url('assets/img/temp/scepter.webp')) ?>" alt="" width="500" height="625">
+  </div>
+
+  <div class="container scepter-grid">
+    <div class="scepter-copy reveal">
+      <span class="eyebrow eyebrow-dark">สัญลักษณ์แห่งเกียรติยศ · ๙ ราชมงคล</span>
+      <h2 id="scepterTitle">พิธีส่งมอบ<br><span>คฑาวัฒนธรรม</span></h2>
+      <p class="scepter-lead">ในคืนพิธีเปิด ศุกร์ที่ ๒ เมษายน ๒๕๗๐ ณ ลานคนเมือง มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร ในฐานะเจ้าภาพครั้งที่ ๑๗ จะประกอบพิธีส่งมอบคฑาวัฒนธรรมอันทรงเกียรติให้แก่ <b>มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา</b> เพื่อสืบสานพระราชปณิธานและรับมอบธงเจ้าภาพในครั้งต่อไป</p>
+
+      <div class="scepter-relay" aria-label="การส่งมอบจาก มทร.พระนคร สู่ มทร.ล้านนา">
+        <div class="sr-item">
+          <span class="sr-num">๑๗</span>
+          <div>
+            <small>เจ้าภาพปัจจุบัน · ๒๕๗๐</small>
+            <strong>มทร.พระนคร</strong>
+          </div>
+        </div>
+        <span class="sr-divider" aria-hidden="true"></span>
+        <div class="sr-item">
+          <span class="sr-num is-next">๑๘</span>
+          <div>
+            <small>เจ้าภาพครั้งต่อไป</small>
+            <strong>มทร.ล้านนา</strong>
+          </div>
+        </div>
+      </div>
+
+      <a class="scepter-more" href="<?= e(base_url('about.php')) ?>#scepter">
+        <span>ชมคฑาวัฒนธรรมเต็มองค์และประวัติความเป็นมา</span>
+        <svg width="18" height="18"><use href="#i-arrow"/></svg>
+      </a>
     </div>
-    <p class="more reveal"><a class="btn btn-tonal" href="<?= e(base_url('universities.php')) ?>">ดูรายละเอียด ๙ มทร.<svg><use href="#i-arrow"/></svg></a></p>
   </div>
 </section>
 
 <div class="river-bridge" aria-hidden="true"><svg class="river"><use href="#river"/></svg></div>
 
-<!-- ===================== VENUE ===================== -->
+<!-- ===================== VENUE (Asymmetric Architectural Spread) ===================== -->
 <section class="section band-cream" id="venue">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow center">สถานที่จัดงาน</span>
-      <h2>การเดินทาง</h2>
-      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    <div class="section-split reveal">
+      <div>
+        <span class="eyebrow">สถานที่จัดงาน</span>
+        <h2>การเดินทาง</h2>
+      </div>
+      <div class="section-split-right">
+        <p>จัดกิจกรรมหลัก ๒ พื้นที่ใจกลางกรุงเทพมหานคร เชื่อมต่อสะดวกทั้งลานคนเมืองและศูนย์เทเวศร์–โชติเวช</p>
+      </div>
     </div>
-    <div class="venues">
-      <article class="vcard reveal">
+    <div class="venues venues-asymmetric">
+      <article class="vcard vcard-primary reveal">
         <div class="map"><iframe loading="lazy" title="แผนที่ ลานคนเมือง ศาลาว่าการกรุงเทพมหานคร" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E0%B8%A5%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87&z=16&output=embed"></iframe></div>
         <div class="vbody">
+          <span class="vindex">๐๑ · เวทีกลาง</span>
           <h3>ลานคนเมือง ศาลาว่าการกรุงเทพมหานคร</h3>
-          <p>เวทีกลาง — พิธีเปิด การแสดงศิลปวัฒนธรรม และการประกวดขับร้องเพลงลูกทุ่ง (ใกล้เสาชิงช้า เขตพระนคร)</p>
+          <p>พิธีเปิด การแสดงศิลปวัฒนธรรม และการประกวดขับร้องเพลงลูกทุ่ง (ใกล้เสาชิงช้า เขตพระนคร)</p>
           <div class="chips"><span class="chip">๑–๔ เม.ย.</span><span class="chip">เขตพระนคร</span></div>
           <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=%E0%B8%A5%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>นำทาง</a>
         </div>
       </article>
-      <article class="vcard reveal">
+      <article class="vcard vcard-secondary reveal">
         <div class="map"><iframe loading="lazy" title="แผนที่ มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3&z=15&output=embed"></iframe></div>
         <div class="vbody">
+          <span class="vindex">๐๒ · สถาบันเจ้าภาพ</span>
           <h3>มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร</h3>
           <p>ศูนย์เทเวศร์ และศูนย์โชติเวช — ลงทะเบียน สัมมนาเครือข่ายประกันคุณภาพฯ และฐานเรียนรู้ภูมิปัญญาไทย</p>
           <div class="chips"><span class="chip">๓๑ มี.ค. – ๓ เม.ย.</span><span class="chip">เขตดุสิต</span></div>
@@ -367,21 +493,25 @@ require __DIR__ . '/includes/header.php';
 <!-- ===================== NEWS & DOWNLOADS ===================== -->
 <section class="section band-ivory" id="news">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow center">ข่าวสาร</span>
-      <h2>ข่าวประกาศและเอกสาร</h2>
-      <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
+    <div class="section-split reveal">
+      <div>
+        <span class="eyebrow">ข่าวสารและเอกสาร</span>
+        <h2>ข่าวประกาศและเอกสาร</h2>
+      </div>
+      <div class="section-split-right">
+        <a class="text-cta" href="<?= e(base_url('news.php')) ?>">ดูข่าวประกาศทั้งหมด<svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
-    <div class="news-grid">
+    <div class="news-grid news-editorial">
       <div class="news-list">
-        <?php foreach ($newsList as $n): ?>
-        <a class="news reveal" href="<?= e(base_url('news-view.php?slug=' . urlencode($n['slug']))) ?>">
+        <?php foreach ($newsList as $nIdx => $n): ?>
+        <a class="news reveal <?= $nIdx === 0 ? 'news-lead' : '' ?>" href="<?= e(base_url('news-view.php?slug=' . urlencode($n['slug']))) ?>">
           <?php if (!empty($n['cover_path'])): ?>
             <span class="img"><img src="<?= e(base_url($n['cover_path'])) ?>" alt="" loading="lazy"></span>
           <?php else: ?>
             <span class="img ph"><img src="<?= e(base_url('assets/img/temp/emblem.webp')) ?>" alt=""></span>
           <?php endif; ?>
-          <span>
+          <span class="news-body">
             <time><?= e(th_date($n['published_at'])) ?></time>
             <h3><?= e($n['title']) ?><?php if ($n['is_sample']): ?><span class="sample">ตัวอย่าง</span><?php endif; ?></h3>
             <p><?= e($n['excerpt']) ?></p>
@@ -389,8 +519,8 @@ require __DIR__ . '/includes/header.php';
         </a>
         <?php endforeach; ?>
       </div>
-      <aside class="dl reveal">
-        <h3><svg width="22" height="22" style="color:var(--gold)"><use href="#i-file"/></svg>เอกสารดาวน์โหลด</h3>
+      <aside class="dl dl-editorial reveal">
+        <h3><svg width="20" height="20" style="color:var(--gold)"><use href="#i-file"/></svg>เอกสารดาวน์โหลด</h3>
         <ul>
           <?php foreach ($downloads as $dl):
             $href = !empty($dl['file_path']) ? base_url($dl['file_path']) : base_url('downloads.php');
@@ -405,7 +535,6 @@ require __DIR__ . '/includes/header.php';
         </ul>
       </aside>
     </div>
-    <p class="more reveal"><a class="btn btn-tonal" href="<?= e(base_url('news.php')) ?>">ข่าวทั้งหมด<svg><use href="#i-arrow"/></svg></a></p>
   </div>
 </section>
 

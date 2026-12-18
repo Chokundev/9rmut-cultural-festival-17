@@ -3,7 +3,7 @@ require_once __DIR__ . '/includes/helpers.php';
 $pdo = db();
 $categories = $pdo->query('SELECT * FROM ' . tbl('contest_categories') . ' ORDER BY sort_order ASC')->fetchAll();
 $awards = $pdo->query(
-    'SELECT a.*, c.title AS cat_title, r.performer_name, r.song_title, r.is_published AS result_published, u.short_name AS uni_name
+    'SELECT a.*, c.title AS cat_title, r.performer_name, r.song_title, r.photo_path, r.is_published AS result_published, u.short_name AS uni_name
      FROM ' . tbl('awards') . ' a
      JOIN ' . tbl('contest_categories') . ' c ON c.id = a.category_id
      LEFT JOIN ' . tbl('results') . ' r ON r.award_id = a.id
@@ -45,39 +45,120 @@ require __DIR__ . '/includes/header.php';
 </section>
 
 <section class="section band-cream">
-  <div class="container" style="max-width:940px">
+  <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow center">ทำเนียบรางวัล</span>
       <h2>รางวัลและผลการประกวด</h2>
       <svg class="underline" aria-hidden="true"><use href="#underline"/></svg>
-      <p>ผลการประกวดจะอัปเดตและเผยแพร่ทันทีหลังประกาศผลบนเวทีกลาง ลานคนเมือง</p>
+      <p>ผลการประกวดและภาพบรรยากาศพิธีมอบรางวัลจะอัปเดตทันทีหลังประกาศผลบนเวทีกลาง ลานคนเมือง</p>
     </div>
 
-    <?php foreach ($groupedAwards as $groupName => $rows): ?>
-    <div style="margin-top:36px" class="reveal">
-      <h3 style="font-size:1.3rem;padding-bottom:12px;border-bottom:1px solid var(--hairline)"><?= e($groupName) ?></h3>
-      <?php foreach ($rows as $row): ?>
-      <div class="result-row">
-        <div>
-          <strong><?= e($row['rank_label']) ?></strong>
-          <?php if ($row['is_royal_trophy']): ?><span class="chip" style="margin-left:8px">ถ้วยพระราชทาน</span><?php endif; ?>
-        </div>
-        <div style="color:var(--muted);font-size:.94rem"><?= e($row['trophy_note']) ?></div>
-        <div style="text-align:right;font-weight:600;color:var(--purple-ink)">
-          <?php if (!empty($row['result_published']) && !empty($row['uni_name'])): ?>
-            <?= e($row['uni_name']) ?>
-            <?php if (!empty($row['performer_name'])): ?>
-              <span style="display:block;font-weight:400;font-size:.86rem;color:var(--muted)"><?= e($row['performer_name']) ?></span>
-            <?php endif; ?>
-          <?php else: ?>
-            <span style="font-weight:400;color:var(--muted)">รอประกาศผล</span>
-          <?php endif; ?>
-        </div>
+    <?php foreach ($groupedAwards as $groupName => $rows):
+      $catTitle = $rows[0]['cat_title'] ?? '';
+      $isSingle = count($rows) === 1;
+    ?>
+    <div class="award-group-block reveal">
+      <div class="award-group-head">
+        <h3><?= e($groupName) ?></h3>
+        <span class="award-group-cat"><?= e($catTitle) ?></span>
       </div>
-      <?php endforeach; ?>
+
+      <div class="award-showcase <?= $isSingle ? 'is-single' : '' ?>">
+        <?php foreach ($rows as $row):
+          $isPub = !empty($row['result_published']) && !empty($row['uni_name']);
+          $hasPhoto = $isPub && !empty($row['photo_path']);
+          $isRoyal = !empty($row['is_royal_trophy']);
+          $captionTitle = $groupName . ' · ' . $row['rank_label'];
+          $captionSub = $isPub
+            ? ($row['uni_name'] . (!empty($row['performer_name']) ? ' — ' . $row['performer_name'] : ''))
+            : '';
+        ?>
+        <article class="award-card <?= $isRoyal ? 'is-royal' : '' ?>">
+          <div class="award-photo">
+            <span class="award-rank-pill"><?= e($row['rank_label']) ?></span>
+            <?php if ($hasPhoto): ?>
+              <button
+                type="button"
+                class="award-photo-btn js-award-zoom"
+                data-src="<?= e(base_url($row['photo_path'])) ?>"
+                data-title="<?= e($captionTitle) ?>"
+                data-sub="<?= e($captionSub) ?>"
+                aria-label="ขยายดูภาพพิธีรับรางวัล <?= e($captionTitle) ?>"
+              >
+                <img src="<?= e(base_url($row['photo_path'])) ?>" alt="ภาพพิธีรับรางวัล <?= e($captionTitle . ' ' . $captionSub) ?>" loading="lazy">
+                <span class="award-photo-zoom">ดูภาพขนาดเต็ม</span>
+              </button>
+            <?php else: ?>
+              <div class="award-photo--empty">
+                <svg aria-hidden="true"><use href="<?= $isRoyal ? '#i-crown' : '#i-trophy' ?>"/></svg>
+                <span><?= $isPub ? 'รออัปโหลดภาพพิธีรับรางวัล' : 'ภาพพิธีมอบรางวัลจะเผยแพร่หลังประกาศผล' ?></span>
+              </div>
+            <?php endif; ?>
+          </div>
+
+          <div class="award-body">
+            <div class="award-trophy-line">
+              <?php if ($isRoyal): ?><span class="award-royal-tag">ถ้วยพระราชทาน</span><?php endif; ?>
+              <span><?= e($row['trophy_note']) ?></span>
+            </div>
+
+            <?php if ($isPub): ?>
+              <div class="award-winner">
+                <strong><?= e($row['uni_name']) ?></strong>
+                <?php if (!empty($row['performer_name'])): ?>
+                  <small><?= e($row['performer_name']) ?></small>
+                <?php endif; ?>
+              </div>
+            <?php else: ?>
+              <div class="award-pending">รอประกาศผลอย่างเป็นทางการ</div>
+            <?php endif; ?>
+          </div>
+        </article>
+        <?php endforeach; ?>
+      </div>
     </div>
     <?php endforeach; ?>
   </div>
 </section>
+
+<dialog class="award-lightbox" id="awardLightbox" aria-labelledby="lightboxTitle">
+  <div class="lightbox-media">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="ปิดภาพ"><svg width="20" height="20"><use href="#i-close"/></svg></button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+  <div class="lightbox-cap">
+    <strong id="lightboxTitle"></strong>
+    <span id="lightboxSub"></span>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  const dlg = document.getElementById("awardLightbox");
+  const img = document.getElementById("lightboxImg");
+  const title = document.getElementById("lightboxTitle");
+  const sub = document.getElementById("lightboxSub");
+  const closeBtn = document.getElementById("lightboxClose");
+  if (!dlg || !img) return;
+
+  document.querySelectorAll(".js-award-zoom").forEach(btn => {
+    btn.addEventListener("click", () => {
+      img.src = btn.dataset.src || "";
+      img.alt = btn.dataset.title || "";
+      title.textContent = btn.dataset.title || "";
+      sub.textContent = btn.dataset.sub || "";
+      if (typeof dlg.showModal === "function") dlg.showModal();
+      else dlg.setAttribute("open", "");
+    });
+  });
+
+  const close = () => {
+    if (typeof dlg.close === "function") { if (dlg.open) dlg.close(); }
+    else dlg.removeAttribute("open");
+  };
+  if (closeBtn) closeBtn.addEventListener("click", close);
+  dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
+})();
+</script>
 
 <?php require __DIR__ . '/includes/footer.php'; ?>
